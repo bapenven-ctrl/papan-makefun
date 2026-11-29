@@ -20,7 +20,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 718,
+   "kelonggaran_menit": 664,
    "kuota": {
     "hari_batas": null,
     "hari_terpakai": null,
@@ -73,7 +73,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 2458,
+   "kelonggaran_menit": 2404,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -126,7 +126,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 3478,
+   "kelonggaran_menit": 3424,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -182,7 +182,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 20458,
+   "kelonggaran_menit": 20404,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -217,12 +217,12 @@
   },
   {
    "blocker": [
-    "MULAI TERAKHIR 2026-11-29T18:30:00Z sudah lewat; sisa ke batas selesai 2026-11-30T02:30:00Z ~4 jam < jam minimum 8 jam (game-2d)",
+    "MULAI TERAKHIR 2026-11-29T18:30:00Z sudah lewat; sisa ke batas selesai 2026-11-30T02:30:00Z ~3 jam < jam minimum 8 jam (game-2d)",
     "MODE REKAM ditolak HTTP 400 - bounty pakai bundle upload, bukan recorded transcripts",
-    "CROSSCHECK ULANG berjalan (dimulai 22:08 UTC) - vonis belum ada"
+    "SUBMIT berjalan - bundle + check 23:00 UTC lolos; submission_id belum ada; berkas notes tidak diperbarui sejak 23:00 UTC"
    ],
    "buka_utc": "2026-11-29T03:00:00Z",
-   "catatan": "$100, 50 tempat; blind rounds 4 (final 2026-11-30T03:00Z); finalist_review 3 besar 30 mnt; MODE UNGGAH bundle; kuota 10/hari, 20 total; BUILDER V1 selesai 21:10 UTC (L4 putaran 3 LOLOS 20:54 UTC, 0 BLOKIR, 3 PERBAIKI + 6 NOTA; commit 8de6f73; dossier sha256 f695180f..., 600.435 byte; CEK VISUAL putaran 6: 0 cacat; gerbang 19 LOLOS 0 GAGAL); CROSSCHECK V1 FIX_FIRST 21:35 UTC; PUTARAN PERBAIKAN 2 selesai 22:08 UTC (9/9 blocker diklaim LOLOS, commit 35d0247, CEK VISUAL putaran 7: 0 cacat, QC buta LOLOS 0 P0); CROSSCHECK ULANG dimulai; MULAI TERAKHIR 18:30Z LEWAT; sisa ke batas selesai 02:30Z ~4 jam < jam minimum 8 jam",
+   "catatan": "$100, 50 tempat; blind rounds 4 (final 2026-11-30T03:00Z); finalist_review 3 besar 30 mnt; MODE UNGGAH bundle; kuota 10/hari, 20 total; BUILDER V1 selesai 21:10 UTC (L4 putaran 3 LOLOS 20:54 UTC, 0 BLOKIR, 3 PERBAIKI + 6 NOTA; commit 8de6f73; dossier sha256 f695180f..., 600.435 byte; CEK VISUAL putaran 6: 0 cacat; gerbang 19 LOLOS 0 GAGAL); CROSSCHECK V1 FIX_FIRST 21:35 UTC; PUTARAN PERBAIKAN 2 selesai 22:08 UTC (9/9 blocker diklaim LOLOS, commit 35d0247, CEK VISUAL putaran 7: 0 cacat, QC buta LOLOS 0 P0); CROSSCHECK ULANG GO 22:31 UTC (0 blocker; sha256 13/13 cocok); SUBMIT: bundle nyata 22:59 UTC (transcripts.tar.gz 3.053.776 byte, sha256 bdd3b724...), makefun check 23:00:21 UTC 14 passed 0 failed; submission_id BELUM ADA",
    "duel_a": {
     "interval": null,
     "n": 0,
@@ -239,15 +239,15 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -242,
+   "kelonggaran_menit": -296,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
     "total_batas": 20,
     "total_terpakai": null
    },
-   "langkah_berikutnya": "CROSSCHECK ULANG",
-   "langkah_terakhir_selesai": "PUTARAN PERBAIKAN 2 selesai 22:08 UTC - 9/9 blocker diklaim LOLOS, commit 35d0247, CEK VISUAL 0 cacat; CROSSCHECK ULANG dimulai",
+   "langkah_berikutnya": "SUBMIT",
+   "langkah_terakhir_selesai": "CROSSCHECK ULANG vonis GO 22:31 UTC (0 blocker; sha256 13/13 cocok; commit 35d0247); SUBMIT berjalan - bundle nyata 22:59 UTC, makefun check 23:00:21 UTC 14 passed 0 failed",
    "menunggu_apa": null,
    "menunggu_sejak_utc": null,
    "mulai_dikerjakan_utc": "2026-11-29T18:14:23Z",
@@ -260,7 +260,7 @@
    "slug": "best-physics-sandbox-game-20261129-0300",
    "status": "DIPROSES",
    "submission_id": null,
-   "submit_status": "belum disubmit",
+   "submit_status": "submit berjalan - belum terkonfirmasi",
    "submit_utc": null,
    "tautan": "https://make.fun/bounty/best-physics-sandbox-game-20261129-0300",
    "tempat_dibayar": 50,
@@ -270,7 +270,7 @@
    "total_peserta": null,
    "type_card": "game-2d.txt",
    "versi": 1,
-   "vonis_crosscheck": "FIX_FIRST (crosscheck V1 21:35 UTC; PUTARAN PERBAIKAN 2 selesai 22:08 UTC, 9/9 blocker diklaim LOLOS, commit 35d0247; CROSSCHECK ULANG dimulai - vonis belum ada)"
+   "vonis_crosscheck": "GO (crosscheck ulang 22:31 UTC; 0 blocker; DUEL B: TIDAK ADA LAWAN TERLIHAT; sha256 13/13 cocok)"
   },
   {
    "blocker": [],
@@ -345,7 +345,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 298,
+   "kelonggaran_menit": 244,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -506,7 +506,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 838,
+   "kelonggaran_menit": 784,
    "kuota": {
     "hari_batas": 20,
     "hari_terpakai": null,
@@ -542,7 +542,7 @@
   {
    "blocker": [],
    "buka_utc": "2026-11-28T00:00:00Z",
-   "catatan": "$100, 50 tempat; V1 mulai SEGERA 2026-11-29T15:40:00Z (titik tengah sudah lewat); MODE UNGGAH bundle; kuota 10/hari, 20 total",
+   "catatan": "$100, 50 tempat; V1 mulai SEGERA 2026-11-29T15:40:00Z (titik tengah sudah lewat); MODE UNGGAH bundle; kuota 10/hari, 20 total; MULAI TERAKHIR 2026-11-29T21:30:00Z LEWAT 1 jam 56 mnt; tenggat tinggal 34 mnt < jam minimum 2 jam - V1 tidak muat",
    "duel_a": {
     "interval": null,
     "n": 0,
@@ -559,7 +559,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -62,
+   "kelonggaran_menit": -116,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -612,7 +612,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 1378,
+   "kelonggaran_menit": 1324,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -667,7 +667,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 1618,
+   "kelonggaran_menit": 1564,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -722,7 +722,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 3298,
+   "kelonggaran_menit": 3244,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -759,10 +759,11 @@
    "blocker": [
     "Duel B tanpa call sah (probe Gemini 403 di 3 key, 18:04 UTC) - submit ditahan M5a",
     "B3 G16 tanpa check kit valid",
-    "B4 G17 bundle belum lengkap"
+    "B4 G17 bundle belum lengkap",
+    "TENGGAT SUDAH LEWAT 2026-11-29T19:00:00Z - V1 hangus"
    ],
    "buka_utc": "2026-11-23T18:43:27Z",
-   "catatan": "Entry siap submit: commit 062293b (LICENSE spdx_id=MIT), CEK VISUAL 0 cacat, determinisme 2 run sha256 identik 6effe452...; kuota saat dicek 17:44 UTC: 0 terpakai, 5 tersisa hari ini; $5, 4 tempat; blind rounds 3 (final = deadline); TENGGAT 2026-11-29T19:00:00Z SUDAH LEWAT tanpa keputusan pemilik - V1 tidak sempat disubmit",
+   "catatan": "Entry siap submit: commit 062293b (LICENSE spdx_id=MIT), CEK VISUAL 0 cacat, determinisme 2 run sha256 identik 6effe452...; kuota saat dicek 17:44 UTC: 0 terpakai, 5 tersisa hari ini; $5, 4 tempat; blind rounds 3 (final = deadline); TENGGAT 2026-11-29T19:00:00Z SUDAH LEWAT 4 jam 26 mnt tanpa keputusan pemilik - V1 tidak sempat disubmit, hangus",
    "duel_a": {
     "interval": null,
     "n": 0,
@@ -779,7 +780,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -302,
+   "kelonggaran_menit": -356,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -991,7 +992,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 478,
+   "kelonggaran_menit": 424,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -1044,7 +1045,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 9358,
+   "kelonggaran_menit": 9304,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -1136,7 +1137,7 @@
     "TENGGAT SUDAH LEWAT 2026-11-29T17:00:00Z"
    ],
    "buka_utc": "2026-11-27T17:00:00Z",
-   "catatan": "$2, 1 tempat; MULAI TERAKHIR 2026-11-29T12:30:00Z sudah lewat; jam minimum 4 jam tidak pernah muat - praktis hangus TENGGAT 2026-11-29T17:00:00Z SUDAH LEWAT - bounty praktis hangus.",
+   "catatan": "$2, 1 tempat; MULAI TERAKHIR 2026-11-29T12:30:00Z sudah lewat; jam minimum 4 jam tidak pernah muat - praktis hangus TENGGAT 2026-11-29T17:00:00Z SUDAH LEWAT 6 jam 26 mnt - bounty hangus.",
    "duel_a": {
     "interval": null,
     "n": 0,
@@ -1153,7 +1154,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -602,
+   "kelonggaran_menit": -656,
    "kuota": {
     "hari_batas": 2,
     "hari_terpakai": null,
@@ -1187,9 +1188,9 @@
    "vonis_crosscheck": null
   }
  ],
- "dibuat_pada_utc": "2026-11-29T22:31:55Z",
+ "dibuat_pada_utc": "2026-11-29T23:29:56Z",
  "kunci": {
-  "langkah_terakhir": "PUTARAN PERBAIKAN 2 selesai 22:08 UTC (9/9 blocker diklaim LOLOS, commit 35d0247, CEK VISUAL 0 cacat); CROSSCHECK ULANG dimulai sebagai subagen baru",
+  "langkah_terakhir": "CROSSCHECK ULANG vonis GO 22:31 UTC (0 blocker; sha256 13/13 cocok; commit 35d0247); SUBMIT berjalan - bundle nyata 22:59 UTC (transcripts.tar.gz 3.053.776 byte), makefun check 23:00:21 UTC 14 passed 0 failed; belum ada submission_id (submit belum terkonfirmasi selesai); berkas notes terakhir diperbarui 23:00 UTC",
   "sejak_utc": "2026-11-29T18:14:23Z",
   "slug": "best-physics-sandbox-game-20261129-0300",
   "terpakai": true
@@ -1202,24 +1203,24 @@
  },
  "peristiwa_terakhir": [
   {
-   "pesan": "penemuan | papan live 30 item (?status=open lengkap, next_cursor null; ?status=draft 0 item; ?status=upcoming HTTP 400): 0 bounty baru — 22 item live sudah tercatat di antrean.md (22 baris), 1 di temuan/ belum digabung pekerja (u-rainaaprilia-one-liner-laugh-off-80619662), 7 item tenggat lewat dilewati (3× motasimfuad judge-laugh dl 2026-11-24T20:30Z, jackxyz72 pump-fun sharpe dl 2026-11-28T17:00Z, riidzhsn pump-fun bot dl 2026-11-28T08:00Z, gorun-gadget tiny-bot dl 2026-11-27T00:00Z, u-mang printer dl 2026-11-29T02:35Z) | tidak ada temuan baru",
-   "waktu_utc": "2026-11-29 21:42:00 UTC"
+   "pesan": "penemuan | papan live 32 item (?status=open lengkap, next_cursor null; ?status=draft 0 item; ?status=upcoming HTTP 400): 0 bounty baru - 22 item live sudah tercatat di antrean.md (22 baris), 3 di temuan/ belum digabung pekerja (btc-race-24h-20261130-0200, best-survival-game-20261130-2200, u-rainaaprilia-one-liner-laugh-off-80619662), 7 item tenggat lewat dilewati | tidak ada temuan baru",
+   "waktu_utc": "2026-11-29 22:59:00 UTC"
   },
   {
-   "pesan": "penemuan | papan live 31 item (?status=open lengkap, next_cursor null; ?status=draft 0 item; ?status=upcoming HTTP 400): 1 bounty baru — btc-race-24h-20261130-0200 (bot trading cbBTC 24 jam, pot $100, 50 tempat, gratis; buka 2026-11-29T21:48Z, tutup 2026-11-30T21:48Z; V1 mulai titik tengah 2026-11-30T09:48Z; race 2026-11-30T22:03Z–2026-12-01T22:03Z; dev gate PnL > $0; hadiah di-escrow USDC Solana, entry wajib tanda tangan dompet Solana) ditulis ke temuan/ sebagai MENUNGGU, router bot-trading.txt di btc-race-24h-20261130-0200/router.md; 22 item lain sudah tercatat di antrean.md, 1 di temuan/ belum digabung pekerja (u-rainaaprilia-one-liner-laugh-off-80619662), 7 item tenggat lewat dilewati (3× motasimfuad judge-laugh dl 2026-11-24T20:30Z, jackxyz72 pump-fun sharpe dl 2026-11-28T17:00Z, riidzhsn pump-fun bot dl 2026-11-28T08:00Z, gorun-gadget tiny-bot dl 2026-11-27T00:00Z, u-mang printer dl 2026-11-29T02:35Z); u-tarekujjaman doppio poster (dl 2026-11-29T17:00Z) dan u-irvan-motion ×2 (dl 2026-11-29T19:00Z) sudah tercatat di antrean.md",
-   "waktu_utc": "2026-11-29 21:57:00 UTC"
+   "pesan": "pekerja | KUNCI TERISI - berhenti: kunci.md milik jalan sebelumnya (makefun-v26-pekerja, best-physics-sandbox-game-20261129-0300, mulai 2026-11-29T18:14:23Z, langkah terakhir CROSSCHECK ULANG GO 22:31 UTC + SUBMIT bundle --dry-run G17); inbox/ kosong; kunci TIDAK diambil alih, antrean.md tidak disentuh | jalan ini berhenti",
+   "waktu_utc": "2026-11-29 23:06:00 UTC"
   },
   {
-   "pesan": "pekerja | PUTARAN PERBAIKAN 2 selesai: 9/9 blocker diklaim LOLOS (B1 kontrak+rubrik 5 kriteria juri verbatim; B2 tanah hijau, D4 3/3 histogram; B3 chip KIPAS 3 DETIK + bar PROGRES, D3 9/9; B4 4 kendaraan baru, D2a 5 tepat lantai; B5 G1/G13 replikasi log mentah; B6 S3 153,8/155,9/155,8/56,6 + kalimat S7; B7 bagian wajib; B8 G10 commit baru; B9 game/ 82.290 byte); commit baru 35d0247 ter-push; CEK VISUAL 0 cacat (putaran 7); makefun check 4 passed 1 failed transcripts_present; QC buta LOLOS 0 P0 | crosscheck ulang dimulai",
-   "waktu_utc": "2026-11-29 22:08:00 UTC"
+   "pesan": "pekerja | KUNCI TERISI - berhenti: kunci.md milik jalan sebelumnya (makefun-v26-pekerja, best-physics-sandbox-game-20261129-0300, mulai 2026-11-29T18:14:23Z, langkah terakhir CROSSCHECK ULANG GO 22:31 UTC + SUBMIT bundle --dry-run G17; berkas notes terakhir diperbarui 23:00 UTC - bundle-real.log/check-bundle.txt - sesi pemegang kunci tampak masih berjalan); inbox/ kosong; kunci TIDAK diambil alih, antrean.md tidak disentuh | jalan ini berhenti",
+   "waktu_utc": "2026-11-29 23:16:00 UTC"
   },
   {
-   "pesan": "penemuan | papan live 32 item (?status=open lengkap, next_cursor null; ?status=draft 0 item; ?status=upcoming HTTP 400): 1 bounty baru — best-survival-game-20261130-2200 (game survival 2D, pot $100, 50 tempat, gratis) ditulis ke temuan/ sebagai BELUM DIBUKA (buka resmi 2026-11-30T22:00:00Z / 05:00 WIB 1 Des; router + jadwal dihitung pekerja saat dibuka); 22 item lain sudah tercatat di antrean.md, 2 di temuan/ belum digabung pekerja (btc-race-24h-20261130-0200, u-rainaaprilia-one-liner-laugh-off-80619662), 7 item tenggat lewat dilewati (3× motasimfuad judge-laugh dl 2026-11-24T20:30Z, jackxyz72 pump-fun sharpe dl 2026-11-28T17:00Z, riidzhsn pump-fun bot dl 2026-11-28T08:00Z, gorun-gadget tiny-bot dl 2026-11-27T00:00Z, u-mang printer dl 2026-11-29T02:35Z); u-tarekujjaman doppio poster (dl 2026-11-29T17:00Z) dan u-irvan-motion ×2 (dl 2026-11-29T19:00Z) sudah tercatat di antrean.md | tidak ada temuan MENUNGGU baru",
-   "waktu_utc": "2026-11-29 22:15:00 UTC"
+   "pesan": "penemuan | papan live 33 item (?status=open lengkap, next_cursor null; ?status=draft 0 item; ?status=upcoming HTTP 400): 1 bounty baru - boost-x-daily-20261129-2300 (\"Boost make.fun's newest posts on X\", $121, 50 tempat, gratis, buka 2026-11-29T23:00Z, tenggat 2026-12-01T04:00Z; router promo-klip-koin.txt, BUKAN TIE-BREAK, MINTA APPROVAL: menuntut posting akun X publik; V1 mulai 2026-11-30T13:30:00Z; temuan + router ditulis) - 32 item lain sudah tercatat (22 di antrean.md, 3 di temuan/)",
+   "waktu_utc": "2026-11-29 23:14:00 UTC"
   },
   {
-   "pesan": "penemuan | papan live 32 item (?status=open lengkap, next_cursor null; ?status=draft 0 item; ?status=upcoming HTTP 400): 0 bounty baru — 22 item live sudah tercatat di antrean.md (22 baris), 3 di temuan/ belum digabung pekerja (btc-race-24h-20261130-0200, best-survival-game-20261130-2200, u-rainaaprilia-one-liner-laugh-off-80619662), 7 item tenggat lewat dilewati (3× motasimfuad judge-laugh dl 2026-11-24T20:30Z, jackxyz72 pump-fun sharpe dl 2026-11-28T17:00Z, riidzhsn pump-fun bot dl 2026-11-28T08:00Z, gorun-gadget tiny-bot dl 2026-11-27T00:00Z, u-mang printer dl 2026-11-29T02:35Z); u-tarekujjaman doppio poster (dl 2026-11-29T17:00Z) dan u-irvan-motion ×2 (dl 2026-11-29T19:00Z) sudah tercatat di antrean.md | tidak ada temuan baru",
-   "waktu_utc": "2026-11-29 22:27:00 UTC"
+   "pesan": "pekerja | KUNCI TERISI - berhenti: kunci.md milik jalan sebelumnya (makefun-v26-pekerja, best-physics-sandbox-game-20261129-0300, mulai 2026-11-29T18:14:23Z, langkah terakhir CROSSCHECK ULANG GO 22:31 UTC + SUBMIT bundle --dry-run G17; berkas notes terakhir diperbarui 23:00 UTC - bundle-real.log/check-bundle.txt, tidak ada pembaruan 23:00-23:25 UTC; antrean.md terakhir diubah 22:39 UTC); inbox/ kosong; kunci TIDAK diambil alih, antrean.md tidak disentuh | jalan ini berhenti",
+   "waktu_utc": "2026-11-29 23:25:00 UTC"
   }
  ],
  "versi_kontrak": 3
