@@ -20,7 +20,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 420,
+      "kelonggaran_menit": 365,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -73,7 +73,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 2160,
+      "kelonggaran_menit": 2105,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -126,7 +126,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 3180,
+      "kelonggaran_menit": 3125,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -182,7 +182,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 20160,
+      "kelonggaran_menit": 20105,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -239,7 +239,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -540,
+      "kelonggaran_menit": -595,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -345,7 +345,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 0,
+      "kelonggaran_menit": -55,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -506,7 +506,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 540,
+      "kelonggaran_menit": 485,
       "kuota": {
         "hari_batas": 20,
         "hari_terpakai": null,
@@ -562,7 +562,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -360,
+      "kelonggaran_menit": -415,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -615,7 +615,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 1080,
+      "kelonggaran_menit": 1025,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -670,7 +670,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 1320,
+      "kelonggaran_menit": 1265,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -725,7 +725,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 3000,
+      "kelonggaran_menit": 2945,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -783,7 +783,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -600,
+      "kelonggaran_menit": -655,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -995,7 +995,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 180,
+      "kelonggaran_menit": 125,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -1048,7 +1048,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 9060,
+      "kelonggaran_menit": 9005,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -1157,7 +1157,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -900,
+      "kelonggaran_menit": -955,
       "kuota": {
         "hari_batas": 2,
         "hari_terpakai": null,
@@ -1191,9 +1191,9 @@
       "vonis_crosscheck": null
     }
   ],
-  "dibuat_pada_utc": "2026-11-30T03:29:38Z",
+  "dibuat_pada_utc": "2026-11-30T04:25:00Z",
   "kunci": {
-    "langkah_terakhir": "CROSSCHECK ULANG vonis GO 22:31 UTC (0 blocker; sha256 13/13 cocok; commit 35d0247); SUBMIT berjalan - bundle nyata 22:59 UTC (transcripts.tar.gz 3.053.776 byte), makefun check 23:00:21 UTC 14 passed 0 failed; belum ada submission_id; tenggat 03:00Z LEWAT - entry GO TIDAK sempat disubmit, V1 hangus; berkas notes terakhir diperbarui 23:00 UTC (4 jam 25 mnt hening); 26 jalan pekerja berturut-turut berhenti di KUNCI TERISI (23:06-03:15 UTC); kunci MASIH dipegang sesudah tenggat",
+    "langkah_terakhir": "CROSSCHECK ULANG vonis GO 22:31 UTC (0 blocker; sha256 13/13 cocok; commit 35d0247); SUBMIT berjalan - bundle nyata 22:59 UTC (transcripts.tar.gz 3.053.776 byte), makefun check 23:00:21 UTC 14 passed 0 failed; belum ada submission_id; tenggat 03:00Z LEWAT 1 jam 25 mnt - entry GO TIDAK sempat disubmit, V1 hangus; berkas notes terakhir diperbarui 23:00 UTC (5 jam 25 mnt hening); 33 baris KUNCI TERISI berturut-turut di peristiwa.md (23:06 UTC 29 Nov - 04:25 UTC 30 Nov); kunci MASIH dipegang sesudah tenggat",
     "sejak_utc": "2026-11-29T18:14:23Z",
     "slug": "best-physics-sandbox-game-20261129-0300",
     "terpakai": true
@@ -1206,24 +1206,24 @@
   },
   "peristiwa_terakhir": [
     {
-      "waktu_utc": "2026-11-30 02:55:00 UTC",
-      "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-24 berturut-turut karena kunci best-physics-sandbox-game-20261129-0300); batas selesai 02:30Z SUDAH LEWAT ~25 mnt"
+      "pesan": "penemuan | papan live 34 item: 1 bounty baru - u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9 (BELUM DIBUKA, buka 2026-11-30T14:00:00Z)",
+      "waktu_utc": "2026-11-30 04:00:00 UTC"
     },
     {
-      "waktu_utc": "2026-11-30 02:57:00 UTC",
-      "pesan": "penemuan | papan live 33 item: 0 bounty baru; ?status=upcoming HTTP 400 (berulang)"
+      "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-30 berturut-turut karena kunci best-physics-sandbox-game-20261129-0300); tenggat 03:00Z SUDAH LEWAT ~65 mnt",
+      "waktu_utc": "2026-11-30 04:05:00 UTC"
     },
     {
-      "waktu_utc": "2026-11-30 03:05:00 UTC",
-      "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-25 berturut-turut); tenggat 03:00Z SUDAH LEWAT ~5 mnt - entry GO TIDAK sempat disubmit"
+      "pesan": "penemuan | papan live 35 item: 1 bounty baru - tiny-checkers-01-run-20261201 (BELUM DIBUKA, buka 2026-12-01T04:00:00Z); ?status=upcoming HTTP 400 (berulang)",
+      "waktu_utc": "2026-11-30 04:12:00 UTC"
     },
     {
-      "waktu_utc": "2026-11-30 03:12:00 UTC",
-      "pesan": "penemuan | papan live 33 item: 0 bounty baru; ?status=upcoming HTTP 400 (berulang)"
+      "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-31 berturut-turut); tenggat 03:00Z SUDAH LEWAT ~75 mnt - entry GO TIDAK sempat disubmit",
+      "waktu_utc": "2026-11-30 04:15:00 UTC"
     },
     {
-      "waktu_utc": "2026-11-30 03:15:00 UTC",
-      "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-26 berturut-turut); tenggat 03:00Z SUDAH LEWAT ~15 mnt - entry GO TIDAK sempat disubmit; best-two-player MULAI TERAKHIR 03:30Z terancam"
+      "pesan": "pekerja | KUNCI TERISI - berhenti; tidak ada pembaruan notes 23:00-04:25 UTC (325 mnt hening); kunci dipegang ~10 jam 11 mnt; tenggat 03:00Z SUDAH LEWAT ~85 mnt",
+      "waktu_utc": "2026-11-30 04:25:00 UTC"
     }
   ],
   "versi_kontrak": 3
