@@ -20,7 +20,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -616,
+      "kelonggaran_menit": -661,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -73,7 +73,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 1124,
+      "kelonggaran_menit": 1079,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -126,7 +126,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 2144,
+      "kelonggaran_menit": 2099,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -182,7 +182,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 19124,
+      "kelonggaran_menit": 19079,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -238,7 +238,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1576,
+      "kelonggaran_menit": -1621,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -344,7 +344,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1036,
+      "kelonggaran_menit": -1081,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -505,7 +505,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -496,
+      "kelonggaran_menit": -541,
       "kuota": {
         "hari_batas": 20,
         "hari_terpakai": null,
@@ -561,7 +561,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1396,
+      "kelonggaran_menit": -1441,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -614,7 +614,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 44,
+      "kelonggaran_menit": -1,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -669,7 +669,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 284,
+      "kelonggaran_menit": 239,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -724,7 +724,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 1964,
+      "kelonggaran_menit": 1919,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -782,7 +782,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1636,
+      "kelonggaran_menit": -1681,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -835,7 +835,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1636,
+      "kelonggaran_menit": -1681,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -994,7 +994,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -856,
+      "kelonggaran_menit": -901,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -1047,7 +1047,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 8024,
+      "kelonggaran_menit": 7979,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -1156,7 +1156,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1936,
+      "kelonggaran_menit": -1981,
       "kuota": {
         "hari_batas": 2,
         "hari_terpakai": null,
@@ -1190,59 +1190,59 @@
       "vonis_crosscheck": null
     }
   ],
-  "dibuat_pada_utc": "2026-11-30T20:45:22Z",
+  "dibuat_pada_utc": "2026-11-30T21:30:31Z",
   "kunci": {
-    "langkah_terakhir": "CROSSCHECK ULANG vonis GO 22:31 UTC (0 blocker; sha256 13/13 cocok; commit 35d0247); SUBMIT berjalan - bundle nyata 22:59 UTC (transcripts.tar.gz 3.053.776 byte), makefun check 23:00:21 UTC 14 passed 0 failed; belum ada submission_id; tenggat 03:00Z lewat 17 jam 46 mnt - entry GO TIDAK sempat disubmit, V1 hangus; berkas notes terakhir diperbarui 23:00 UTC (21 jam 45 mnt hening); 125 jalan pekerja berturut-turut berhenti di KUNCI TERISI (23:06 UTC 29 Nov - 20:25 UTC 30 Nov); kunci MASIH dipegang sesudah tenggat",
-    "sejak_utc": "2026-11-29T18:14:23Z",
+    "terpakai": true,
     "slug": "best-physics-sandbox-game-20261129-0300",
-    "terpakai": true
+    "sejak_utc": "2026-11-29T18:14:23Z",
+    "langkah_terakhir": "CROSSCHECK ULANG vonis GO 22:31 UTC (0 blocker; sha256 13/13 cocok; commit 35d0247); SUBMIT berjalan - bundle nyata 22:59 UTC (transcripts.tar.gz 3.053.776 byte), makefun check 23:00:21 UTC 14 passed 0 failed; belum ada submission_id; tenggat 03:00Z lewat 18 jam 30 mnt - entry GO TIDAK sempat disubmit, V1 hangus; berkas notes terakhir diperbarui 23:00 UTC (22 jam 30 mnt hening); minimal 131 jalan pekerja berturut-turut berhenti di KUNCI TERISI (23:06 UTC 29 Nov - 21:25 UTC 30 Nov; peristiwa.md 21:05/21:25 menulis penomoran ke-29/ke-30 yang tidak konsisten dengan ke-128 pada 20:55); kunci MASIH dipegang sesudah tenggat"
   },
   "kunci_prioritas": {
-    "langkah_terakhir": null,
-    "sejak_utc": null,
+    "terpakai": false,
     "slug": null,
-    "terpakai": false
+    "sejak_utc": null,
+    "langkah_terakhir": null
   },
   "peristiwa_terakhir": [
     {
-      "pesan": "penemuan | 4 bounty baru: u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d (MENUNGGU, $2) + u-drewwcode, u-mfnakmal-two-words-of-dread, u-mfnakmal-best-sunset-photo (SELESAI berbayar); papan live 68 item",
-      "waktu_utc": "2026-11-30T19:40:10Z"
+      "waktu_utc": "2026-11-30T20:35:05Z",
+      "pesan": "2026-11-30T20:35:05Z | pekerja: KUNCI TERISI (best-physics-sandbox-game-20261129-0300, mulai 2026-11-29T18:14:23Z, langkah terakhir CROSSCHECK ULANG GO 22:31 UTC) — inbox kosong, tidak ada buka-kunci/tandai-mati yang cocok; BERHENTI sesuai langkah 1, kunci tidak disentuh."
     },
     {
-      "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-121 berturut-turut)",
-      "waktu_utc": "2026-11-30T19:45:02Z"
+      "waktu_utc": "2026-11-30T20:42:00Z",
+      "pesan": "GET https://make.fun/api/competitions?status=open → 50 item halaman 1 + 16 item halaman 2, next_cursor null — lengkap, total 66 (sama seperti jalan 20:28 UTC); ?status=draft 0 item; ?status=upcoming HTTP 400 seperti sebelumnya; cek silang halaman depan make.fun (crawl 20:28 UTC, cache): 45 live + 5 "
     },
     {
-      "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-122 berturut-turut)",
-      "waktu_utc": "2026-11-30T19:55:01Z"
+      "waktu_utc": "2026-11-30T20:45:04Z",
+      "pesan": "KUNCI TERISI — berhenti: kunci.md masih dipegang sesi pekerja best-physics-sandbox-game-20261129-0300 sejak 2026-11-29T18:14:23Z (langkah terakhir: CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT bundle --dry-run G17 jalan). Inbox kosong (inbox/done/ juga kosong): tidak ada buka-kunc"
     },
     {
-      "pesan": "penemuan | papan live 68 item; tidak ada bounty baru",
-      "waktu_utc": "2026-11-30T19:59:08Z"
+      "waktu_utc": "2026-11-30T20:55:01Z",
+      "pesan": "KUNCI TERISI — berhenti: kunci.md masih dipegang sesi pekerja best-physics-sandbox-game-20261129-0300 sejak 2026-11-29T18:14:23Z (langkah terakhir: CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT bundle --dry-run G17 jalan). Inbox kosong (inbox/done/ juga kosong): tidak ada buka-kunc"
     },
     {
-      "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-123 berturut-turut)",
-      "waktu_utc": "2026-11-30T20:05:00Z"
+      "waktu_utc": "2026-11-30T20:57:00Z",
+      "pesan": "GET https://make.fun/api/competitions?status=open → 50 item halaman 1 + 16 item halaman 2, next_cursor null — lengkap, total 66 (sama seperti jalan 20:42 UTC); ?status=draft 0 item; ?status=upcoming HTTP 400 seperti sebelumnya; cek silang halaman depan make.fun (crawl 20:28 UTC, cache): 45 live + 5 "
     },
     {
-      "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-124 berturut-turut)",
-      "waktu_utc": "2026-11-30T20:15:02Z"
+      "waktu_utc": "2026-11-30T21:05:18Z",
+      "pesan": "KUNCI TERISI — berhenti: kunci.md masih dipegang sesi pekerja best-physics-sandbox-game-20261129-0300 sejak 2026-11-29T18:14:23Z (langkah terakhir: CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT); inbox/ kosong — tidak ada buka-kunci-best-physics-sandbox-game-20261129-0300.txt maupu"
     },
     {
-      "pesan": "penemuan | TEMUAN BARU best-arcade-game-20261201-2000 ($100, 50 tempat, game-2d.txt, MENUNGGU, tenggat 2026-12-02T20:00:00Z)",
-      "waktu_utc": "2026-11-30T20:17:19Z"
+      "waktu_utc": "2026-11-30T21:15:34Z",
+      "pesan": "KUNCI TERISI — berhenti: kunci.md masih dipegang sesi pekerja best-physics-sandbox-game-20261129-0300 sejak 2026-11-29T18:14:23Z (langkah terakhir: CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT); inbox/ kosong — tidak ada buka-kunci-best-physics-sandbox-game-20261129-0300.txt maupu"
     },
     {
-      "pesan": "penemuan | papan live 66 item; 7 slug kedaluwarsa tidak lagi tampil (physics-sandbox, fighting-game, btc-race-4h, ni28, u-irvan-motion x2, u-tarekujjaman)",
-      "waktu_utc": "2026-11-30T20:17:19Z"
+      "waktu_utc": "2026-11-30T21:12:00Z",
+      "pesan": "GET https://make.fun/api/competitions?status=open → 50 item + halaman 2 → 16 item, next_cursor null — lengkap (66 total); ?status=draft 0 item; cek silang halaman depan make.fun (crawl 21:12 UTC): 5 upcoming, semua sudah tercatat; 43 slug lain di halaman depan diverifikasi satu per satu via API — se"
     },
     {
-      "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-125 berturut-turut); ni29 MULAI TERAKHIR tinggal 55 mnt",
-      "waktu_utc": "2026-11-30T20:25:04Z"
+      "waktu_utc": "2026-11-30T21:25:01Z",
+      "pesan": "KUNCI TERISI — berhenti: kunci.md masih dipegang sesi pekerja best-physics-sandbox-game-20261129-0300 sejak 2026-11-29T18:14:23Z (langkah terakhir: CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT); inbox/ kosong (inbox/done/ juga kosong) — tidak ada buka-kunci-best-physics-sandbox-ga"
     },
     {
-      "pesan": "laporan | token-radar-01 dev #6.239/23.504 -> #6.242/23,508 (leaderboard API live, view=performance); ni28 final tetap #680/13.770",
-      "waktu_utc": "2026-11-30T20:32:00Z"
+      "waktu_utc": "2026-11-30T21:27:28Z",
+      "pesan": "papan live 66 item (?status=open halaman 1 50 + halaman 2 16, next_cursor null; ?status=draft 0 item; ?status=upcoming HTTP 400 seperti sebelumnya); cek silang halaman depan make.fun (crawl 21:27 UTC): 45 live + 1 judging + 5 upcoming + 50 done — semua judul cocok dengan slug yang sudah tercatat di "
     }
   ],
   "versi_kontrak": 3
