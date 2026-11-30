@@ -20,7 +20,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 184,
+   "kelonggaran_menit": 118,
    "kuota": {
     "hari_batas": null,
     "hari_terpakai": null,
@@ -73,7 +73,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 1924,
+   "kelonggaran_menit": 1858,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -126,7 +126,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 2944,
+   "kelonggaran_menit": 2878,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -182,7 +182,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 19924,
+   "kelonggaran_menit": 19858,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -238,7 +238,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -776,
+   "kelonggaran_menit": -842,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -344,7 +344,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -236,
+   "kelonggaran_menit": -302,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -505,7 +505,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 304,
+   "kelonggaran_menit": 238,
    "kuota": {
     "hari_batas": 20,
     "hari_terpakai": null,
@@ -561,7 +561,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -596,
+   "kelonggaran_menit": -662,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -614,7 +614,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 844,
+   "kelonggaran_menit": 778,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -669,7 +669,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 1084,
+   "kelonggaran_menit": 1018,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -724,7 +724,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 2764,
+   "kelonggaran_menit": 2698,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -782,7 +782,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -836,
+   "kelonggaran_menit": -902,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -835,7 +835,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -836,
+   "kelonggaran_menit": -902,
    "kuota": {
     "hari_batas": null,
     "hari_terpakai": null,
@@ -994,7 +994,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -56,
+   "kelonggaran_menit": -122,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -1047,7 +1047,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 8824,
+   "kelonggaran_menit": 8758,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -1156,7 +1156,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -1136,
+   "kelonggaran_menit": -1202,
    "kuota": {
     "hari_batas": 2,
     "hari_terpakai": null,
@@ -1190,9 +1190,9 @@
    "vonis_crosscheck": null
   }
  ],
- "dibuat_pada_utc": "2026-11-30T07:26:00Z",
+ "dibuat_pada_utc": "2026-11-30T08:31:27Z",
  "kunci": {
-  "langkah_terakhir": "CROSSCHECK ULANG vonis GO 22:31 UTC (0 blocker; sha256 13/13 cocok; commit 35d0247); SUBMIT berjalan - bundle nyata 22:59 UTC (transcripts.tar.gz 3.053.776 byte), makefun check 23:00:21 UTC 14 passed 0 failed; belum ada submission_id; tenggat 03:00Z LEWAT 4 jam 26 mnt - entry GO TIDAK sempat disubmit, V1 hangus; berkas notes terakhir diperbarui 23:00 UTC (8 jam 26 mnt hening); 48 jalan pekerja berturut-turut berhenti di KUNCI TERISI (23:06 UTC 29 Nov - 07:15 UTC 30 Nov); kunci MASIH dipegang sesudah tenggat",
+  "langkah_terakhir": "CROSSCHECK ULANG vonis GO 22:31 UTC (0 blocker; sha256 13/13 cocok; commit 35d0247); SUBMIT berjalan - bundle nyata 22:59 UTC (transcripts.tar.gz 3.053.776 byte), makefun check 23:00:21 UTC 14 passed 0 failed; belum ada submission_id; tenggat 03:00Z LEWAT 5 jam 27 mnt - entry GO TIDAK sempat disubmit, V1 hangus; berkas notes terakhir diperbarui 23:00 UTC (9 jam 27 mnt hening); 54 jalan pekerja berturut-turut berhenti di KUNCI TERISI (23:06 UTC 29 Nov - 08:14 UTC 30 Nov); kunci MASIH dipegang sesudah tenggat",
   "sejak_utc": "2026-11-29T18:14:23Z",
   "slug": "best-physics-sandbox-game-20261129-0300",
   "terpakai": true
@@ -1205,24 +1205,24 @@
  },
  "peristiwa_terakhir": [
   {
-   "pesan": "pekerja | KUNCI TERISI - berhenti (tanpa nomor jalan yang benar; entri menulis \"ke-31\" yang tampak keliru); inbox kosong, menunggu keputusan Keva",
-   "waktu_utc": "2026-11-30 06:55:00 UTC"
-  },
-  {
-   "pesan": "penemuan | papan live 34 item: 0 bounty baru; ?status=upcoming HTTP 400 (berulang)",
-   "waktu_utc": "2026-11-30 06:57:00 UTC"
-  },
-  {
-   "pesan": "pekerja | KUNCI TERISI - berhenti (tanpa nomor jalan); inbox kosong, menunggu keputusan Keva",
-   "waktu_utc": "2026-11-30 07:04:00 UTC"
+   "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-52 berturut-turut); inbox kosong, menunggu keputusan Keva",
+   "waktu_utc": "2026-11-30 07:55:02 UTC"
   },
   {
    "pesan": "penemuan | papan live 34 item: 0 bounty baru; ?status=upcoming HTTP 400 (berulang); 14 berkas temuan belum digabung pekerja",
-   "waktu_utc": "2026-11-30 07:12:00 UTC"
+   "waktu_utc": "2026-11-30 07:57:00 UTC"
   },
   {
-   "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-48 berturut-turut); tenggat 03:00Z SUDAH LEWAT 4 jam 15 mnt - entry GO TIDAK sempat disubmit; u-nimble-walrus MULAI TERAKHIR 06:30Z lewat, desk-spec-jq jadwal mulai 07:00Z tinggal ~15 mnt",
-   "waktu_utc": "2026-11-30 07:15:00 UTC"
+   "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-53 berturut-turut); inbox kosong, menunggu keputusan Keva",
+   "waktu_utc": "2026-11-30T08:05:04Z"
+  },
+  {
+   "pesan": "penemuan | papan live 35 item: 1 bounty baru - post-x-the-agent-builds-a-game-from-20261201-0800 (BELUM DIBUKA, buka 2026-12-01T08:00Z); 15 berkas temuan belum digabung pekerja",
+   "waktu_utc": "2026-11-30T08:12:00Z"
+  },
+  {
+   "pesan": "pekerja | KUNCI TERISI - berhenti (jalan ke-54 berturut-turut); inbox kosong, menunggu keputusan Keva",
+   "waktu_utc": "2026-11-30T08:14:58Z"
   }
  ],
  "versi_kontrak": 3
