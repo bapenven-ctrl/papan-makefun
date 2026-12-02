@@ -1194,7 +1194,7 @@
    "vonis_crosscheck": null
   }
  ],
- "dibuat_pada_utc": "2026-12-02T11:28:07Z",
+ "dibuat_pada_utc": "2026-12-02T11:28:57Z",
  "kunci": {
   "langkah_terakhir": "CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT (bundle --dry-run G17 jalan)",
   "sejak_utc": "2026-11-29T18:14:23Z",
