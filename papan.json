@@ -20,7 +20,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -13263,
+   "kelonggaran_menit": -13324,
    "kuota": {
     "hari_batas": null,
     "hari_terpakai": null,
@@ -73,7 +73,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -11523,
+   "kelonggaran_menit": -11584,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -126,7 +126,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -10503,
+   "kelonggaran_menit": -10564,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -165,7 +165,7 @@
     "kuota akun Data Unavailable - cek sebelum submit"
    ],
    "buka_utc": "2026-11-14T10:00:00Z",
-   "catatan": "$1.325 (10 tempat: #1 $1.000, #2–5 $50, #6–10 $25); B 2026-11-14T10:00:00Z, C 2026-12-14T10:00:00Z (rentang 30 hari); V1 mulai SEGERA 2026-11-29T15:40Z — rentang > 10 hari, B+12 jam sudah lewat; V2 mulai 2026-12-13T22:00:00Z (C-12 jam, rentang > 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-12-14T03:30:00Z; kelonggaran ~14 hari 12 jam; jam minimum 6 jam (dashboard); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 5/hari, 10 total; kuota akun Data Unavailable; router di token-radar-01/router.md; Catatan: intake Lapis 1 (26 Nov) menahan bounty ini MINTA APPROVAL; antrean v26.2 dibangun baru dari papan live ; MINTA APPROVAL: Duel B tanpa call sah — vonis GO crosscheck ulang (crosscheck-v1-ulang.md) tetapi laporan memuat DUEL B: TANPA CALL SAH, jadi submit tertahan (OTOMASI langkah 6); route Gemini 403 policy di sandbox (probe pemeriksa + probe induk 16:57 UTC), bukan 429/503; pemilik memutus: jalankan Duel B dari sesi berakses Gemini, atau setujui submit tanpa data duel (tulis setuju-token-radar-01.txt di inbox), atau tunggu; entry siap submit: commit e3a45ec, CEK VISUAL 0 cacat (skrip pack exit 0), gate 7/7, ENTRY FINAL lama 01a20415-f1e1-7122-822e-299b0e9e4545 rank live 11000 rate 0,901329; TENGGAT 2026-12-14T10:00:00Z dalam 4 hari 18 jam 27 mnt",
+   "catatan": "$1.325 (10 tempat: #1 $1.000, #2–5 $50, #6–10 $25); B 2026-11-14T10:00:00Z, C 2026-12-14T10:00:00Z (rentang 30 hari); V1 mulai SEGERA 2026-11-29T15:40Z — rentang > 10 hari, B+12 jam sudah lewat; V2 mulai 2026-12-13T22:00:00Z (C-12 jam, rentang > 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-12-14T03:30:00Z; kelonggaran ~14 hari 12 jam; jam minimum 6 jam (dashboard); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 5/hari, 10 total; kuota akun Data Unavailable; router di token-radar-01/router.md; Catatan: intake Lapis 1 (26 Nov) menahan bounty ini MINTA APPROVAL; antrean v26.2 dibangun baru dari papan live ; MINTA APPROVAL: Duel B tanpa call sah — vonis GO crosscheck ulang (crosscheck-v1-ulang.md) tetapi laporan memuat DUEL B: TANPA CALL SAH, jadi submit tertahan (OTOMASI langkah 6); route Gemini 403 policy di sandbox (probe pemeriksa + probe induk 16:57 UTC), bukan 429/503; pemilik memutus: jalankan Duel B dari sesi berakses Gemini, atau setujui submit tanpa data duel (tulis setuju-token-radar-01.txt di inbox), atau tunggu; entry siap submit: commit e3a45ec, CEK VISUAL 0 cacat (skrip pack exit 0), gate 7/7, ENTRY FINAL lama 01a20415-f1e1-7122-822e-299b0e9e4545 rank live 11068 rate 0,901329; TENGGAT 2026-12-14T10:00:00Z dalam 4 hari 17 jam 26 mnt",
    "duel_a": {
     "interval": null,
     "n": 0,
@@ -182,7 +182,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 6477,
+   "kelonggaran_menit": 6416,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -195,7 +195,7 @@
    "menunggu_sejak_utc": "2026-11-29T17:27:00Z",
    "mulai_dikerjakan_utc": "2026-11-29T15:45:48Z",
    "mulai_terakhir_utc": "2026-12-14T03:30:00Z",
-   "peringkat": 11000,
+   "peringkat": 11068,
    "prioritas": false,
    "putaran": 1,
    "selesai_dikerjakan_utc": null,
@@ -210,7 +210,7 @@
    "tenggat_utc": "2026-12-14T10:00:00Z",
    "tie_break": false,
    "tipe_baru": null,
-   "total_peserta": 36690,
+   "total_peserta": 36782,
    "type_card": "dashboard.txt",
    "versi": 1,
    "vonis_crosscheck": "GO (crosscheck ulang delta B1+B3, 2026-11-29 17:21-17:25 UTC; Duel B TANPA CALL SAH - submit ditahan)"
@@ -238,7 +238,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -14223,
+   "kelonggaran_menit": -14284,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -344,7 +344,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -13683,
+   "kelonggaran_menit": -13744,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -506,7 +506,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -13143,
+   "kelonggaran_menit": -13204,
    "kuota": {
     "hari_batas": 20,
     "hari_terpakai": null,
@@ -562,7 +562,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -14043,
+   "kelonggaran_menit": -14104,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -617,7 +617,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -12603,
+   "kelonggaran_menit": -12664,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -673,7 +673,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -12363,
+   "kelonggaran_menit": -12424,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -728,7 +728,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -10683,
+   "kelonggaran_menit": -10744,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -786,7 +786,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -14283,
+   "kelonggaran_menit": -14344,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -839,7 +839,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -14283,
+   "kelonggaran_menit": -14344,
    "kuota": {
     "hari_batas": null,
     "hari_terpakai": null,
@@ -998,7 +998,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -13503,
+   "kelonggaran_menit": -13564,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -1051,7 +1051,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -4623,
+   "kelonggaran_menit": -4684,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -1160,7 +1160,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -14583,
+   "kelonggaran_menit": -14644,
    "kuota": {
     "hari_batas": 2,
     "hari_terpakai": null,
@@ -1194,7 +1194,7 @@
    "vonis_crosscheck": null
   }
  ],
- "dibuat_pada_utc": "2026-12-09T15:33:00Z",
+ "dibuat_pada_utc": "2026-12-09T16:34:00Z",
  "kunci": {
   "langkah_terakhir": "LANGKAH TERAKHIR SELESAI: CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT (bundle --dry-run G17 jalan)",
   "sejak_utc": "2026-11-29T18:14:23Z",
@@ -1209,44 +1209,44 @@
  },
  "peristiwa_terakhir": [
   {
-   "pesan": "Wed Dec  9 14:35:01 UTC 2026 PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-09T14:35:01"
+   "pesan": "Wed Dec  9 15:35:06 UTC 2026 PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-09T15:35:06"
   },
   {
-   "pesan": "2026-12-09T14:42:xxZ (21:42 WIB 9 Des) — PENEMUAN makefun-v26-penemuan: TIDAK ADA BOUNTY BARU. GET https://make.fun/api/competitions?status=open&limit=1000 → 158 item, TURUN 1 dari 159 di jalan 14:27 UTC 9 Des, next_cursor null — lengkap; ?status=draft → 0 item; daftar penuh ?limit=1000&demo=include&activity=times → 889 item (730 resolved + 158 open + 1 cancelled), sama dengan jalan 14:27 UTC (1 item open pindah ke resolved). Cek silang programatik vs antrean.md + antrean-prioritas.md + temuan/ (termasuk temuan/done/) + direktori kerja + papan.json: selisih 0 pada open. Halaman depan make.fun (curl 14:42 UTC, 71.482 byte, HTTP 200): 100 slug /bounty/ unik, semuanya sudah tercatat. 384 slug di daftar penuh yang belum tercatat semuanya berstatus resolved (publishedAt terbaru 2026-11-29T05:09:00Z, bukan bounty baru). 51 item open sudah lewat tenggatnya, semuanya sudah tercatat/dilewati di jalan-jalan sebelumnya — tidak ada slug baru di antaranya. 6 slug open ber-publishedAt di masa depan, semuanya sudah tercatat di temuan/ (15:15Z u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4 — BELUM DIBUKA, buka ~33 mnt lagi; 20:00Z boost-x-daily-20261209-2000 — ditolak, menuntut like; 10 Des 00:00Z bounty-entrants-daily-20261210-0000 — DITOLAK berbayar; 10 Des 00:10Z u-azazex-your-session-has-expired-the-one-line-6bbcc24e — BELUM DIBUKA; 10 Des 08:00Z best-farming-game-20261210-0800 — DITOLAK berbayar; 10 Des 12:00Z desk-sharpe-climb-20261210 — DITOLAK berbayar). news-image-20261207 masih cancelled. Tidak ada berkas temuan baru; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
-   "waktu_utc": "2026-12-09T14:42"
+   "pesan": "2026-12-09T15:42:xxZ (22:42 WIB 9 Des) — PENEMUAN makefun-v26-penemuan: TIDAK ADA BOUNTY BARU. GET https://make.fun/api/competitions?status=open&limit=1000 → 161 item, SAMA dengan jalan 15:12 UTC 9 Des, next_cursor null — lengkap; ?status=draft → 0 item; daftar penuh ?limit=1000&demo=include&activity=times → 892 item (730 resolved + 161 open + 1 cancelled), sama dengan jalan 15:12 UTC. Cek silang programatik vs antrean.md + antrean-prioritas.md + temuan/ (termasuk temuan/done/) + direktori kerja + papan.json: selisih 0 pada open. Halaman depan make.fun (curl 15:42 UTC, 72.685 byte, HTTP 200): 101 slug /bounty/ unik, semuanya sudah tercatat. 384 slug di daftar penuh yang belum tercatat semuanya berstatus resolved (publishedAt terbaru 2026-11-29T05:09:00Z, bukan bounty baru). 52 item open sudah lewat tenggatnya, semuanya sudah tercatat/dilewati di jalan-jalan sebelumnya — tidak ada slug baru di antaranya. 5 slug open ber-publishedAt di masa depan, semuanya sudah tercatat di temuan/ (20:00Z boost-x-daily-20261209-2000 — ditolak, menuntut like; 10 Des 00:00Z bounty-entrants-daily-20261210-0000 — DITOLAK berbayar; 10 Des 00:10Z u-azazex-your-session-has-expired-the-one-line-6bbcc24e — BELUM DIBUKA; 10 Des 08:00Z best-farming-game-20261210-0800 — DITOLAK berbayar; 10 Des 12:00Z desk-sharpe-climb-20261210 — DITOLAK berbayar). news-image-20261207 masih cancelled. CATATAN UNTUK PEKERJA: u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4 sudah melewati waktu buka resminya 15:15Z (22:15 WIB) — tercatat di temuan/ sebagai BELUM DIBUKA; pekerja yang memindahkannya ke MENUNGGU (router + jadwal V1/V2) begitu kunci dilepas. Tidak ada berkas temuan baru ditulis; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh.",
+   "waktu_utc": "2026-12-09T15:42"
   },
   {
-   "pesan": "Wed Dec  9 14:45:01 UTC 2026 PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-09T14:45:01"
+   "pesan": "Wed Dec  9 15:45:09 UTC 2026 PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-09T15:45:09"
   },
   {
-   "pesan": "2026-12-09T14:55:01Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-09T14:55:01"
+   "pesan": "2026-12-09T15:55:10Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-09T15:55:10"
   },
   {
-   "pesan": "2026-12-09T14:59:xxZ (21:59 WIB 9 Des) — PENEMUAN makefun-v26-penemuan: 1 BOUNTY BARU, DITOLAK BERBAYAR. GET https://make.fun/api/competitions?status=open&limit=1000 → 159 item, NAIK 1 dari 158 di jalan 14:42 UTC 9 Des, next_cursor null — lengkap; ?status=draft → 0 item; daftar penuh ?limit=1000&demo=include&activity=times → 890 item (730 resolved + 159 open + 1 cancelled), naik 1 dari 889. Cek silang programatik vs antrean.md + antrean-prioritas.md + temuan/ (termasuk temuan/done/) + direktori kerja + papan.json: selisih 1 — hanya slug baru ini. Halaman depan make.fun (curl 14:57 UTC, 71.753 byte, HTTP 200): 101 slug /bounty/ unik, semuanya sudah tercatat. 384 slug di daftar penuh yang belum tercatat semuanya berstatus resolved (publishedAt terbaru 2026-11-29T05:09:00Z, bukan bounty baru). 52 item open sudah lewat tenggatnya, semuanya sudah tercatat/dilewati di jalan-jalan sebelumnya — tidak ada slug baru di antaranya. 6 slug open ber-publishedAt di masa depan, semuanya sudah tercatat di temuan/ (15:15Z u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4 — BELUM DIBUKA; 20:00Z boost-x-daily-20261209-2000 — ditolak, menuntut like; 10 Des 00:00Z bounty-entrants-daily-20261210-0000 — DITOLAK berbayar; 10 Des 00:10Z u-azazex-your-session-has-expired-the-one-line-6bbcc24e — BELUM DIBUKA; 10 Des 08:00Z best-farming-game-20261210-0800 — DITOLAK berbayar; 10 Des 12:00Z desk-sharpe-climb-20261210 — DITOLAK berbayar). news-image-20261207 masih cancelled. BOUNTY BARU: u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906 — \"A Ghost's Five-Star Review of the Haunted House\", DITOLAK BERBAYAR (entry fee $0.40; pot $2, 3 tempat: #1 $1 / #2 $0,60 / #3 $0,40), SUDAH DIBUKA 2026-12-09T14:54:39Z, tenggat 2026-12-12T08:10:00Z; deliverable: program menulis satu teks ulasan bintang lima hantu, maks. 500 karakter, ke /output/entry.txt, juri AI berpasangan (3 ronde Swiss + playoff 5 besar). Tidak menuntut like posting sosial media. Router tidak dijalankan. File temuan ditulis; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
-   "waktu_utc": "2026-12-09T14:59"
+   "pesan": "2026-12-09T15:57:xxZ (22:57 WIB 9 Des) — PENEMUAN makefun-v26-penemuan: TIDAK ADA BOUNTY BARU. GET https://make.fun/api/competitions?status=open&limit=1000 → 161 item, SAMA dengan jalan 15:12 UTC 9 Des, next_cursor null — lengkap; ?status=draft → 0 item; daftar penuh ?limit=1000&demo=include&activity=times → 892 item (730 resolved + 161 open + 1 cancelled), sama dengan jalan 15:12 UTC. Cek silang programatik vs antrean.md + antrean-prioritas.md + temuan/ (termasuk temuan/done/) + direktori kerja + papan.json: selisih 0 pada open. Halaman depan make.fun (curl 15:57 UTC, 72.660 byte, HTTP 200): 101 slug /bounty/ unik, semuanya sudah tercatat. 384 slug di daftar penuh yang belum tercatat semuanya berstatus resolved (publishedAt terbaru 2026-11-29T05:09:00Z, bukan bounty baru). 52 item open sudah lewat tenggatnya, semuanya sudah tercatat/dilewati di jalan-jalan sebelumnya — tidak ada slug baru di antaranya. 5 slug open ber-publishedAt di masa depan, semuanya sudah tercatat di temuan/ (20:00Z boost-x-daily-20261209-2000 — ditolak, menuntut like; 10 Des 00:00Z bounty-entrants-daily-20261210-0000 — DITOLAK berbayar; 10 Des 00:10Z u-azazex-your-session-has-expired-the-one-line-6bbcc24e — BELUM DIBUKA; 10 Des 08:00Z best-farming-game-20261210-0800 — DITOLAK berbayar; 10 Des 12:00Z desk-sharpe-climb-20261210 — DITOLAK berbayar). CATATAN UNTUK PEKERJA: u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4 sudah melewati waktu buka resminya 15:15Z (22:15 WIB) — tercatat di temuan/ sebagai BELUM DIBUKA; pekerja yang memindahkannya ke MENUNGGU (router + jadwal V1/V2) begitu kunci dilepas. news-image-20261207 masih cancelled. Tidak ada berkas temuan baru; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
+   "waktu_utc": "2026-12-09T15:57"
   },
   {
-   "pesan": "Wed Dec  9 15:05:02 UTC 2026 PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-09T15:05:02"
+   "pesan": "Wed Dec  9 16:05:10 UTC 2026 PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-09T16:05:10"
   },
   {
-   "pesan": "2026-12-09T15:12:xxZ (22:12 WIB 9 Des) — PENEMUAN makefun-v26-penemuan: 2 BOUNTY BARU, KEDUANYA DITOLAK BERBAYAR. GET https://make.fun/api/competitions?status=open&limit=1000 → 161 item, NAIK 2 dari 159 di jalan 14:59 UTC 9 Des, next_cursor null — lengkap; ?status=draft → 0 item; daftar penuh ?limit=1000&demo=include&activity=times → 892 item (730 resolved + 161 open + 1 cancelled), naik 2 dari 890. Cek silang programatik vs antrean.md + antrean-prioritas.md + temuan/ (termasuk temuan/done/) + direktori kerja + papan.json: selisih 2 — hanya kedua slug baru ini. Halaman depan make.fun (curl 15:12 UTC, 71.761 byte, HTTP 200): 101 slug /bounty/ unik, keduanya slug baru belum tampil di halaman depan. 384 slug di daftar penuh yang belum tercatat semuanya berstatus resolved (publishedAt terbaru 2026-11-29T05:09:00Z, bukan bounty baru). 52 item open sudah lewat tenggatnya, semuanya sudah tercatat/dilewati di jalan-jalan sebelumnya — tidak ada slug baru di antaranya. 6 slug open ber-publishedAt di masa depan, semuanya sudah tercatat di temuan/ (15:15Z u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4 — BELUM DIBUKA, buka ~3 mnt lagi; 20:00Z boost-x-daily-20261209-2000 — ditolak, menuntut like; 10 Des 00:00Z bounty-entrants-daily-20261210-0000 — DITOLAK berbayar; 10 Des 00:10Z u-azazex-your-session-has-expired-the-one-line-6bbcc24e — BELUM DIBUKA; 10 Des 08:00Z best-farming-game-20261210-0800 — DITOLAK berbayar; 10 Des 12:00Z desk-sharpe-climb-20261210 — DITOLAK berbayar). news-image-20261207 masih cancelled. BOUNTY BARU: (1) u-kin-count-primes-fast-fastest-python-program-35bb596d — \"Count Primes, Fast: Fastest Python Program\", DITOLAK BERBAYAR (entry fee $0.40; pot $2.20, 3 tempat: #1 $1,10 / #2 $0,66 / #3 $0,44), SUDAH DIBUKA 2026-12-09T14:59:03Z, tenggat 2026-12-15T08:50:00Z; deliverable: program Python tercepat menghitung jumlah prima di tiap rentang batch di bawah satu triliun, penilai metrik CPU time (python3.13, hidden tests, 9 kontestan tercepat, tie-break 95% confidence). (2) u-kin-the-moon-s-breakup-text-to-the-sun-1ab7eeba — \"The Moon's Breakup Text to the Sun\", DITOLAK BERBAYAR (entry fee $0.40; pot $2.20, 3 tempat sama), SUDAH DIBUKA 2026-12-09T15:01:41Z, tenggat 2026-12-12T08:15:00Z; deliverable: program menulis satu teks putus cinta Bulan–Matahari, maks. 500 karakter, ke /output/entry.txt, juri AI berpasangan (3 ronde Swiss + playoff 5 besar). Keduanya tidak menuntut like posting sosial media. Router tidak dijalankan untuk keduanya — ditolak aturan pemilik sebelum routing. File temuan ditulis untuk keduanya; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
-   "waktu_utc": "2026-12-09T15:12"
+   "pesan": "Wed Dec  9 16:15:09 UTC 2026 PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-09T16:15:09"
   },
   {
-   "pesan": "Wed Dec  9 15:15:08 UTC 2026 PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-09T15:15:08"
+   "pesan": "2026-12-09T16:12:xxZ (23:12 WIB 9 Des) — PENEMUAN makefun-v26-penemuan: 2 BOUNTY BARU, KEDUANYA GRATIS (teks-program-penghasil-teks). GET https://make.fun/api/competitions?status=open&limit=1000 → 163 item, NAIK 2 dari 161 di jalan 15:57 UTC 9 Des, next_cursor null — lengkap; ?status=draft → 0 item; daftar penuh ?limit=1000&demo=include&activity=times → 894 item (730 resolved + 163 open + 1 cancelled), naik 2 dari 892. Cek silang programatik vs antrean.md + antrean-prioritas.md + temuan/ (termasuk temuan/done/) + direktori kerja + papan.json: selisih 2 — hanya kedua slug baru ini. Halaman depan make.fun (curl 16:12 UTC, 72.605 byte, HTTP 200): 101 slug /bounty/ unik, keduanya slug baru jalan ini tampil di halaman depan. 384 slug di daftar penuh yang belum tercatat semuanya berstatus resolved (publishedAt terbaru 2026-11-29T05:09:00Z, bukan bounty baru). 52 item open sudah lewat tenggatnya, semuanya sudah tercatat/dilewati di jalan-jalan sebelumnya — tidak ada slug baru di antaranya. 5 slug open ber-publishedAt di masa depan, semuanya sudah tercatat di temuan/ (20:00Z boost-x-daily-20261209-2000 — ditolak, menuntut like; 10 Des 00:00Z bounty-entrants-daily-20261210-0000 — DITOLAK berbayar; 10 Des 00:10Z u-azazex-your-session-has-expired-the-one-line-6bbcc24e — BELUM DIBUKA; 10 Des 08:00Z best-farming-game-20261210-0800 — DITOLAK berbayar; 10 Des 12:00Z desk-sharpe-climb-20261210 — DITOLAK berbayar). news-image-20261207 masih cancelled. BOUNTY BARU: (1) u-bigdih-out-of-office-one-liner-showdown-a2352500 — \"Out-of-Office One-Liner Showdown\", GRATIS, $2 (3 tempat: #1 $0,91, #2 $0,64, #3 $0,45), SUDAH DIBUKA 2026-12-09T16:03:36Z, tenggat 2026-12-09T22:00:00Z (05:00 WIB 10 Des); type-card teks-program-penghasil-teks.txt (program main.py/main.ts menulis satu pesan out-of-office 1–120 karakter ke /output/entry.txt; juri AI z-ai/glm-5.3-flash, 3 ronde Swiss + playoff 5 besar, blind rounds 3); V1 mulai titik tengah 2026-12-09T19:01:48Z, MULAI TERAKHIR 2026-12-09T20:30:00Z; 31 submission sudah masuk; status MENUNGGU, langkah berikutnya BUILDER. (2) u-quick-wren-74-4139-one-line-one-whole-story-dc69208a — \"One Line, One Whole Story\", GRATIS, $2 (10 tempat: #1 $0,63 … #10 $0,02), SUDAH DIBUKA 2026-12-09T16:03:22Z, tenggat 2026-12-10T16:05:00Z (23:05 WIB 10 Des); type-card teks-program-penghasil-teks.txt (program menulis satu baris cerita utuh 1–240 karakter ke /output/entry.txt; juri AI sama, 3 ronde Swiss + playoff 12 besar, blind rounds 3); V1 mulai titik tengah 2026-12-10T04:04:11Z, MULAI TERAKHIR 2026-12-10T14:35:00Z; 37 submission sudah masuk; status MENUNGGU, langkah berikutnya BUILDER. Keduanya tidak menuntut like posting sosial media; keduanya BUKAN TIE-BREAK (penilai juri AI). File temuan ditulis untuk keduanya (plus router.md); antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
+   "waktu_utc": "2026-12-09T16:12"
   },
   {
-   "pesan": "2026-12-09T15:25:05Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-09T15:25:05"
+   "pesan": "2026-12-09T16:25:04Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-09T16:25:04"
   },
   {
-   "pesan": "2026-12-09T15:27:xxZ (22:27 WIB 9 Des) — PENEMUAN makefun-v26-penemuan: TIDAK ADA BOUNTY BARU. GET https://make.fun/api/competitions?status=open&limit=1000 → 161 item, SAMA dengan jalan 15:12 UTC 9 Des, next_cursor null — lengkap; ?status=draft → 0 item; daftar penuh ?limit=1000&demo=include&activity=times → 892 item (730 resolved + 161 open + 1 cancelled), sama dengan jalan 15:12 UTC. Cek silang programatik vs antrean.md + antrean-prioritas.md + temuan/ (termasuk temuan/done/) + direktori kerja + papan.json: selisih 0 pada open. Halaman depan make.fun (curl 15:27 UTC, 72.661 byte, HTTP 200): 101 slug /bounty/ unik, semuanya sudah tercatat. 384 slug di daftar penuh yang belum tercatat semuanya berstatus resolved (publishedAt terbaru 2026-11-29T05:09:00Z, bukan bounty baru). 52 item open sudah lewat tenggatnya, semuanya sudah tercatat/dilewati di jalan-jalan sebelumnya — tidak ada slug baru di antaranya. 5 slug open ber-publishedAt di masa depan, semuanya sudah tercatat di temuan/ (20:00Z boost-x-daily-20261209-2000 — ditolak, menuntut like; 10 Des 00:00Z bounty-entrants-daily-20261210-0000 — DITOLAK berbayar; 10 Des 00:10Z u-azazex-your-session-has-expired-the-one-line-6bbcc24e — BELUM DIBUKA; 10 Des 08:00Z best-farming-game-20261210-0800 — DITOLAK berbayar; 10 Des 12:00Z desk-sharpe-climb-20261210 — DITOLAK berbayar). u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4 sudah lewat waktu bukanya (15:15Z) dan sudah tercatat di temuan/ (BELUM DIBUKA) — pemindahan ke MENUNGGU + hitung jadwal menjadi tugas pekerja. news-image-20261207 masih cancelled. Tidak ada berkas temuan baru; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
-   "waktu_utc": "2026-12-09T15:27"
+   "pesan": "2026-12-09T16:27:xxZ (23:27 WIB 9 Des) — PENEMUAN makefun-v26-penemuan: TIDAK ADA BOUNTY BARU. GET https://make.fun/api/competitions?status=open&limit=1000 → 163 item, SAMA dengan jalan 16:12 UTC 9 Des, next_cursor null — lengkap; ?status=draft → 0 item; daftar penuh ?limit=1000&demo=include&activity=times → 894 item (730 resolved + 163 open + 1 cancelled), sama dengan jalan 16:12 UTC. Cek silang programatik vs antrean.md + antrean-prioritas.md + temuan/ (termasuk temuan/done/) + direktori kerja + papan.json: selisih 0 pada open. Halaman depan make.fun (curl 16:27 UTC, 72.627 byte, HTTP 200): 101 slug /bounty/ unik, semuanya sudah tercatat. 384 slug di daftar penuh yang belum tercatat semuanya berstatus resolved (publishedAt terbaru 2026-11-29T05:09:00Z, bukan bounty baru). 52 item open sudah lewat tenggatnya, semuanya sudah tercatat/dilewati di jalan-jalan sebelumnya — tidak ada slug baru di antaranya. 5 slug open ber-publishedAt di masa depan, semuanya sudah tercatat di temuan/ (20:00Z boost-x-daily-20261209-2000 — ditolak, menuntut like; 10 Des 00:00Z bounty-entrants-daily-20261210-0000 — DITOLAK berbayar; 10 Des 00:10Z u-azazex-your-session-has-expired-the-one-line-6bbcc24e — BELUM DIBUKA; 10 Des 08:00Z best-farming-game-20261210-0800 — DITOLAK berbayar; 10 Des 12:00Z desk-sharpe-climb-20261210 — DITOLAK berbayar). news-image-20261207 masih cancelled. CATATAN UNTUK PEKERJA: u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4 sudah melewati waktu buka resminya 15:15Z (22:15 WIB) — tercatat di temuan/ sebagai BELUM DIBUKA; pekerja yang memindahkannya ke MENUNGGU (router + jadwal V1/V2) begitu kunci dilepas. Tidak ada berkas temuan baru; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
+   "waktu_utc": "2026-12-09T16:27"
   }
  ],
  "versi_kontrak": 3
