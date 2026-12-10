@@ -20,7 +20,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -14814,
+   "kelonggaran_menit": -14874,
    "kuota": {
     "hari_batas": null,
     "hari_terpakai": null,
@@ -73,7 +73,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -13074,
+   "kelonggaran_menit": -13134,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -126,7 +126,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -12054,
+   "kelonggaran_menit": -12114,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -182,7 +182,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 4926,
+   "kelonggaran_menit": 4866,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -195,7 +195,7 @@
    "menunggu_sejak_utc": "2026-11-29T17:27:00Z",
    "mulai_dikerjakan_utc": "2026-11-29T15:45:48Z",
    "mulai_terakhir_utc": "2026-12-14T03:30:00Z",
-   "peringkat": 12763,
+   "peringkat": 12812,
    "prioritas": false,
    "putaran": 1,
    "selesai_dikerjakan_utc": null,
@@ -210,7 +210,7 @@
    "tenggat_utc": "2026-12-14T10:00:00Z",
    "tie_break": false,
    "tipe_baru": null,
-   "total_peserta": 39643,
+   "total_peserta": 39723,
    "type_card": "dashboard.txt",
    "versi": 1,
    "vonis_crosscheck": "GO (crosscheck ulang delta B1+B3, 2026-11-29 17:21-17:25 UTC; Duel B TANPA CALL SAH - submit ditahan)"
@@ -238,7 +238,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -15774,
+   "kelonggaran_menit": -15834,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -344,7 +344,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -15234,
+   "kelonggaran_menit": -15294,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -506,7 +506,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -14694,
+   "kelonggaran_menit": -14754,
    "kuota": {
     "hari_batas": 20,
     "hari_terpakai": null,
@@ -562,7 +562,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -15594,
+   "kelonggaran_menit": -15654,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -617,7 +617,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -14154,
+   "kelonggaran_menit": -14214,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -673,7 +673,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -13914,
+   "kelonggaran_menit": -13974,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -728,7 +728,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -12234,
+   "kelonggaran_menit": -12294,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -786,7 +786,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -15834,
+   "kelonggaran_menit": -15894,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -839,7 +839,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -15834,
+   "kelonggaran_menit": -15894,
    "kuota": {
     "hari_batas": null,
     "hari_terpakai": null,
@@ -998,7 +998,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -15054,
+   "kelonggaran_menit": -15114,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -1051,7 +1051,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -6174,
+   "kelonggaran_menit": -6234,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -1160,7 +1160,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -16134,
+   "kelonggaran_menit": -16194,
    "kuota": {
     "hari_batas": 2,
     "hari_terpakai": null,
@@ -1194,7 +1194,7 @@
    "vonis_crosscheck": null
   }
  ],
- "dibuat_pada_utc": "2026-12-10T17:24:00Z",
+ "dibuat_pada_utc": "2026-12-10T18:24:00Z",
  "kunci": {
   "langkah_terakhir": "LANGKAH TERAKHIR SELESAI: CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT (bundle --dry-run G17 jalan)",
   "sejak_utc": "2026-11-29T18:14:23Z",
@@ -1209,44 +1209,44 @@
  },
  "peristiwa_terakhir": [
   {
-   "pesan": "2026-12-10T16:24:57Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-10T16:24:57"
+   "pesan": "2026-12-10T17:25:01Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-10T17:25:01"
   },
   {
-   "pesan": "Thu Dec 10 16:27:52 UTC 2026 PENEMUAN makefun-v26-penemuan: daftar open 164 slug (sama seperti jalan 16:12 UTC — 0 masuk, 0 keluar), draft 0, daftar penuh 946 item (781 resolved + 164 open + 1 cancelled), halaman depan 101 slug (0 belum tercatat) — tidak ada bounty baru. 48 item open sudah lewat tenggatnya, semuanya sudah tercatat. 3 open ber-publishedAt di masa depan (boost-x-daily-20261210-2000 2026-12-10T20:00Z, desk-spec-rego-20261211 2026-12-11T12:00Z, best-roguelike-deckbuilder-game-20261211-1600 2026-12-11T16:00Z) sudah tercatat di temuan/. 384 slug daftar penuh yang belum tercatat semuanya berstatus resolved (bukan bounty baru). Snapshot jalan ini di hidden_files/penemuan/open-slugs-20261210T1627Z.json dan full-slugs-20261210T1627Z.json (raw: raw-20261210T1627Z/, skrip: discover-20261210T1627Z.py). Tidak ada berkas temuan baru; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
-   "waktu_utc": "2026-12-10T16:27:52"
+   "pesan": "Thu Dec 10 17:27:57 UTC 2026 PENEMUAN makefun-v26-penemuan: daftar open 164 slug (sama seperti jalan 17:12 UTC — 0 masuk, 0 keluar), draft 0, daftar penuh 946 item (781 resolved + 164 open + 1 cancelled), halaman depan 101 slug (0 belum tercatat) — tidak ada bounty baru. 48 item open sudah lewat tenggatnya, semuanya sudah tercatat. 3 open ber-publishedAt di masa depan (boost-x-daily-20261210-2000 2026-12-10T20:00Z, desk-spec-rego-20261211 2026-12-11T12:00Z, best-roguelike-deckbuilder-game-20261211-1600 2026-12-11T16:00Z) sudah tercatat di temuan/. 384 slug daftar penuh yang belum tercatat semuanya berstatus resolved/cancelled lama (bukan bounty baru). Snapshot jalan ini di hidden_files/penemuan/open-slugs-20261210T1727Z.json dan full-slugs-20261210T1727Z.json (raw: raw-20261210T1727Z/, skrip: discover-20261210T1727Z.py). Tidak ada berkas temuan baru; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
+   "waktu_utc": "2026-12-10T17:27:57"
   },
   {
-   "pesan": "2026-12-10T16:34:58Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-10T16:34:58"
+   "pesan": "2026-12-10T17:34:58Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-10T17:34:58"
   },
   {
-   "pesan": "Thu Dec 10 16:43:02 UTC 2026 PENEMUAN makefun-v26-penemuan: daftar open 164 slug (sama seperti jalan 16:27 UTC — 0 masuk, 0 keluar), draft 0, daftar penuh 946 item (781 resolved + 164 open + 1 cancelled), halaman depan 101 slug (0 belum tercatat) — tidak ada bounty baru. 48 item open sudah lewat tenggatnya, semuanya sudah tercatat. 3 open ber-publishedAt di masa depan (boost-x-daily-20261210-2000 2026-12-10T20:00Z, desk-spec-rego-20261211 2026-12-11T12:00Z, best-roguelike-deckbuilder-game-20261211-1600 2026-12-11T16:00Z) sudah tercatat di temuan/. 384 slug daftar penuh yang belum tercatat semuanya berstatus resolved (publishedAt terbaru 2026-11-29T05:09:00Z, bukan bounty baru). Snapshot jalan ini di hidden_files/penemuan/open-slugs-20261210T1642Z.json dan full-slugs-20261210T1642Z.json (raw: raw-20261210T1642Z/, skrip: discover-20261210T1642Z.py). Tidak ada berkas temuan baru; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
-   "waktu_utc": "2026-12-10T16:43:02"
+   "pesan": "Thu Dec 10 17:42:52 UTC 2026 PENEMUAN makefun-v26-penemuan: daftar open 164 slug (sama seperti jalan 17:27 UTC — 0 masuk, 0 keluar), draft 0, daftar penuh 946 item (781 resolved + 164 open + 1 cancelled), halaman depan 101 slug (0 belum tercatat) — tidak ada bounty baru. 48 item open sudah lewat tenggatnya, semuanya sudah tercatat. 3 open ber-publishedAt di masa depan (boost-x-daily-20261210-2000 2026-12-10T20:00Z, desk-spec-rego-20261211 2026-12-11T12:00Z, best-roguelike-deckbuilder-game-20261211-1600 2026-12-11T16:00Z) sudah tercatat di temuan/. 384 slug daftar penuh yang belum tercatat semuanya berstatus resolved (publishedAt terbaru 2026-11-29T05:09:00Z, bukan bounty baru). Snapshot jalan ini di hidden_files/penemuan/open-slugs-20261210T1742Z.json dan full-slugs-20261210T1742Z.json (raw: raw-20261210T1742Z/, skrip: discover-20261210T1742Z.py). Tidak ada berkas temuan baru; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
+   "waktu_utc": "2026-12-10T17:42:52"
   },
   {
-   "pesan": "2026-12-10T16:44:58Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-10T16:44:58"
+   "pesan": "2026-12-10T17:44:57Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-10T17:44:57"
   },
   {
-   "pesan": "2026-12-10T16:54:58Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-10T16:54:58"
+   "pesan": "2026-12-10T17:54:58Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-10T17:54:58"
   },
   {
-   "pesan": "Thu Dec 10 16:58:01 UTC 2026 PENEMUAN makefun-v26-penemuan: daftar open 164 slug (sama seperti jalan 16:42 UTC — 0 masuk, 0 keluar), draft 0, daftar penuh 946 item (781 resolved + 164 open + 1 cancelled), halaman depan 101 slug (0 belum tercatat) — tidak ada bounty baru. 48 item open sudah lewat tenggatnya, semuanya sudah tercatat. 3 open ber-publishedAt di masa depan (boost-x-daily-20261210-2000 2026-12-10T20:00Z, desk-spec-rego-20261211 2026-12-11T12:00Z, best-roguelike-deckbuilder-game-20261211-1600 2026-12-11T16:00Z) sudah tercatat di temuan/. 384 slug daftar penuh yang belum tercatat semuanya berstatus resolved/cancelled lama (bukan bounty baru). Snapshot jalan ini di hidden_files/penemuan/open-slugs-20261210T1657Z.json dan full-slugs-20261210T1657Z.json (raw: raw-20261210T1657Z/, skrip: discover-20261210T1657Z.py). Tidak ada berkas temuan baru; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
-   "waktu_utc": "2026-12-10T16:58:01"
+   "pesan": "Thu Dec 10 17:58:20 UTC 2026 PENEMUAN makefun-v26-penemuan: 1 bounty baru — u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e (\"Tiny RLE: Shortest Node 22 Run-Length Encoder Wins\", sponsor bryanphan) — GRATIS (entryFeeUsd null; pot $2, 10 tempat: #1 $0,62 … #10 $0,03), metrik-grader, MENUNGGU/BUILDER, temuan + router.md ditulis, dikonfirmasi detail API (HTTP 200, 46.274 byte; acceptingSubmissions true) + requirements (HTTP 200, 147.696 byte; harness program/v1) + halaman bounty (HTTP 200, 51.190 byte); buka 2026-12-10T17:54:50Z, tenggat 2026-12-15T23:00:00Z, rentang 5 hari 5 jam 5 mnt 10 dtk, V1 titik tengah 2026-12-13T08:27:25Z, V2 2026-12-15T11:00:00Z; bukan TIE-BREAK (ukuran terkompresi halus), bukan JALUR CEPAT; tidak menuntut like posting sosial media. Cek silang: daftar open API 164 slug (sama seperti jalan 17:42 UTC — 1 masuk, 1 keluar ke resolved) + draft 0 + daftar penuh 947 item (782 resolved + 164 open + 1 cancelled) + halaman depan 101 slug (0 belum tercatat) — hanya slug baru ini. 47 item open sudah lewat tenggatnya, semuanya sudah tercatat. 3 open ber-publishedAt di masa depan (boost-x-daily-20261210-2000 2026-12-10T20:00Z, desk-spec-rego-20261211 2026-12-11T12:00Z, best-roguelike-deckbuilder-game-20261211-1600 2026-12-11T16:00Z) sudah tercatat di temuan/. 384 slug daftar penuh yang belum tercatat selain slug baru ini semuanya berstatus resolved/cancelled lama (bukan bounty baru). Snapshot jalan ini di hidden_files/penemuan/open-slugs-20261210T1757Z.json dan full-slugs-20261210T1757Z.json (raw: raw-20261210T1757Z/, skrip: discover-20261210T1757Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
+   "waktu_utc": "2026-12-10T17:58:20"
   },
   {
-   "pesan": "2026-12-10T17:05:01Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-10T17:05:01"
+   "pesan": "2026-12-10T18:05:00Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-10T18:05:00"
   },
   {
-   "pesan": "Thu Dec 10 17:12:55 UTC 2026 PENEMUAN makefun-v26-penemuan: daftar open 164 slug (sama seperti jalan 16:57 UTC — 0 masuk, 0 keluar), draft 0, daftar penuh 946 item (781 resolved + 164 open + 1 cancelled), halaman depan 101 slug (0 belum tercatat) — tidak ada bounty baru. 48 item open sudah lewat tenggatnya, semuanya sudah tercatat. 3 open ber-publishedAt di masa depan (boost-x-daily-20261210-2000 2026-12-10T20:00Z, desk-spec-rego-20261211 2026-12-11T12:00Z, best-roguelike-deckbuilder-game-20261211-1600 2026-12-11T16:00Z) sudah tercatat di temuan/. 384 slug daftar penuh yang belum tercatat semuanya berstatus resolved/cancelled lama (bukan bounty baru). Snapshot jalan ini di hidden_files/penemuan/open-slugs-20261210T1712Z.json dan full-slugs-20261210T1712Z.json (raw: raw-20261210T1712Z/, skrip: discover-20261210T1712Z.py). Tidak ada berkas temuan baru; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
-   "waktu_utc": "2026-12-10T17:12:55"
+   "pesan": "Thu Dec 10 18:12:52 UTC 2026 PENEMUAN makefun-v26-penemuan: daftar open 164 slug (sama seperti jalan 17:57 UTC — 0 masuk, 0 keluar), draft 0, daftar penuh 947 item (782 resolved + 164 open + 1 cancelled), halaman depan 101 slug (0 belum tercatat) — tidak ada bounty baru. 47 item open sudah lewat tenggatnya, semuanya sudah tercatat. 3 open ber-publishedAt di masa depan (boost-x-daily-20261210-2000 2026-12-10T20:00Z, desk-spec-rego-20261211 2026-12-11T12:00Z, best-roguelike-deckbuilder-game-20261211-1600 2026-12-11T16:00Z) sudah tercatat di temuan/. 384 slug daftar penuh yang belum tercatat semuanya berstatus resolved lama (bukan bounty baru). Snapshot jalan ini di hidden_files/penemuan/open-slugs-20261210T1812Z.json dan full-slugs-20261210T1812Z.json (raw: raw-20261210T1812Z/, skrip: discover-20261210T1812Z.py). Tidak ada berkas temuan baru; antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih dipegang physics-sandbox sejak 29 Nov, antrean tetap beku; pekerja terhenti di rem kunci.",
+   "waktu_utc": "2026-12-10T18:12:52"
   },
   {
-   "pesan": "2026-12-10T17:14:58Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-10T17:14:58"
+   "pesan": "2026-12-10T18:14:57Z PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-10T18:14:57"
   }
  ],
  "versi_kontrak": 3
