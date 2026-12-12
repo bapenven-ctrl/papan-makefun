@@ -20,7 +20,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -17634,
+   "kelonggaran_menit": -17694,
    "kuota": {
     "hari_batas": null,
     "hari_terpakai": null,
@@ -73,7 +73,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -15894,
+   "kelonggaran_menit": -15954,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -126,7 +126,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -14874,
+   "kelonggaran_menit": -14934,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -165,7 +165,7 @@
     "kuota akun Data Unavailable - cek sebelum submit"
    ],
    "buka_utc": "2026-11-14T10:00:00Z",
-   "catatan": "$1.325 (10 tempat: #1 $1.000, #2–5 $50, #6–10 $25); B 2026-11-14T10:00:00Z, C 2026-12-14T10:00:00Z (rentang 30 hari); V1 mulai SEGERA 2026-11-29T15:40Z — rentang > 10 hari, B+12 jam sudah lewat; V2 mulai 2026-12-13T22:00:00Z (C-12 jam, rentang > 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-12-14T03:30:00Z; kelonggaran ~14 hari 12 jam; jam minimum 6 jam (dashboard); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 5/hari, 10 total; kuota akun Data Unavailable; router di token-radar-01/router.md; Catatan: intake Lapis 1 (26 Nov) menahan bounty ini MINTA APPROVAL; antrean v26.2 dibangun baru dari papan live ; MINTA APPROVAL: Duel B tanpa call sah — vonis GO crosscheck ulang (crosscheck-v1-ulang.md) tetapi laporan memuat DUEL B: TANPA CALL SAH, jadi submit tertahan (OTOMASI langkah 6); route Gemini 403 policy di sandbox (probe pemeriksa + probe induk 16:57 UTC), bukan 429/503; pemilik memutus: jalankan Duel B dari sesi berakses Gemini, atau setujui submit tanpa data duel (tulis setuju-token-radar-01.txt di inbox), atau tunggu; entry siap submit: commit e3a45ec, CEK VISUAL 0 cacat (skrip pack exit 0), gate 7/7, ENTRY FINAL lama 01a20415-f1e1-7122-822e-299b0e9e4545 rank live 13120 rate 0,901329; TENGGAT 2026-12-14T10:00:00Z dalam 1 hari 17 jam 36 mnt",
+   "catatan": "$1.325 (10 tempat: #1 $1.000, #2–5 $50, #6–10 $25); B 2026-11-14T10:00:00Z, C 2026-12-14T10:00:00Z (rentang 30 hari); V1 mulai SEGERA 2026-11-29T15:40Z — rentang > 10 hari, B+12 jam sudah lewat; V2 mulai 2026-12-13T22:00:00Z (C-12 jam, rentang > 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-12-14T03:30:00Z; kelonggaran ~14 hari 12 jam; jam minimum 6 jam (dashboard); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 5/hari, 10 total; kuota akun Data Unavailable; router di token-radar-01/router.md; Catatan: intake Lapis 1 (26 Nov) menahan bounty ini MINTA APPROVAL; antrean v26.2 dibangun baru dari papan live ; MINTA APPROVAL: Duel B tanpa call sah — vonis GO crosscheck ulang (crosscheck-v1-ulang.md) tetapi laporan memuat DUEL B: TANPA CALL SAH, jadi submit tertahan (OTOMASI langkah 6); route Gemini 403 policy di sandbox (probe pemeriksa + probe induk 16:57 UTC), bukan 429/503; pemilik memutus: jalankan Duel B dari sesi berakses Gemini, atau setujui submit tanpa data duel (tulis setuju-token-radar-01.txt di inbox), atau tunggu; entry siap submit: commit e3a45ec, CEK VISUAL 0 cacat (skrip pack exit 0), gate 7/7, ENTRY FINAL lama 01a20415-f1e1-7122-822e-299b0e9e4545 rank live 13120 rate 0,901329; TENGGAT 2026-12-14T10:00:00Z dalam 1 hari 16 jam 36 mnt",
    "duel_a": {
     "interval": null,
     "n": 0,
@@ -182,7 +182,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": 2106,
+   "kelonggaran_menit": 2046,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -238,7 +238,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -18594,
+   "kelonggaran_menit": -18654,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -344,7 +344,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -18054,
+   "kelonggaran_menit": -18114,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -506,7 +506,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -17514,
+   "kelonggaran_menit": -17574,
    "kuota": {
     "hari_batas": 20,
     "hari_terpakai": null,
@@ -562,7 +562,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -18414,
+   "kelonggaran_menit": -18474,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -617,7 +617,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -16974,
+   "kelonggaran_menit": -17034,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -673,7 +673,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -16734,
+   "kelonggaran_menit": -16794,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -728,7 +728,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -15054,
+   "kelonggaran_menit": -15114,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -786,7 +786,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -18654,
+   "kelonggaran_menit": -18714,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -839,7 +839,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -18654,
+   "kelonggaran_menit": -18714,
    "kuota": {
     "hari_batas": null,
     "hari_terpakai": null,
@@ -998,7 +998,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -17874,
+   "kelonggaran_menit": -17934,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -1051,7 +1051,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -8994,
+   "kelonggaran_menit": -9054,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -1160,7 +1160,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -18954,
+   "kelonggaran_menit": -19014,
    "kuota": {
     "hari_batas": 2,
     "hari_terpakai": null,
@@ -1194,7 +1194,7 @@
    "vonis_crosscheck": null
   }
  ],
- "dibuat_pada_utc": "2026-12-12T16:24:00Z",
+ "dibuat_pada_utc": "2026-12-12T17:24:00Z",
  "kunci": {
   "langkah_terakhir": "LANGKAH TERAKHIR SELESAI: CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT (bundle --dry-run G17 jalan)",
   "sejak_utc": "2026-11-29T18:14:23Z",
@@ -1210,43 +1210,43 @@
  "peristiwa_terakhir": [
   {
    "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-12T15:25:02Z"
+   "waktu_utc": "2026-12-12T16:24:58Z"
   },
   {
-   "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru (daftar open API 142 slug, 0 masuk 0 keluar vs jalan 15:12 UTC; draft 0; daftar penuh 994 item (851 resolved + 142 open + 1 cancelled), 0 masuk 0 k",
-   "waktu_utc": "2026-12-12T15:27Z"
-  },
-  {
-   "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-12T15:34:59Z"
-  },
-  {
-   "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru (daftar open API 142 slug, 0 masuk 0 keluar vs jalan 15:27 UTC; draft 0; daftar penuh 994 item (851 resolved + 142 open + 1 cancelled), 0 masuk 0 k",
-   "waktu_utc": "2026-12-12T15:42Z"
+   "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru (daftar open API 143 slug, 0 masuk 0 keluar vs jalan 16:12 UTC; draft 0; daftar penuh 995 item (851 resolved + 143 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 105 slug, 0 belum tercatat; slug daftar penuh lain yang belum tercatat semuanya resolved/cancelled lama; 29 item open sudah lewat tenggatnya, semuanya sudah tercatat; 8 open publishedAt masa depan, semuanya sudah tercatat). Snapshot di hidden_files/penemuan/open-slugs-20261212T1",
+   "waktu_utc": "2026-12-12T16:27Z"
   },
   {
    "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-12T15:44:58Z"
+   "waktu_utc": "2026-12-12T16:34:58Z"
+  },
+  {
+   "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru (daftar open API 142 slug, 0 masuk 1 keluar vs jalan 16:27 UTC — keluar: best-roguelike-deckbuilder-game-20261211-1600; draft 0; daftar penuh 995 item (852 resolved + 142 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 104 slug, 0 belum tercatat; slug daftar penuh lain yang belum tercatat semuanya resolved/cancelled lama; 28 item open sudah lewat tenggatnya, semuanya sudah tercatat; 8 open publishedAt masa depan, semuanya sudah tercatat).",
+   "waktu_utc": "2026-12-12T16:42Z"
   },
   {
    "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-12T15:55:00Z"
-  },
-  {
-   "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru (daftar open API 142 slug, 0 masuk 0 keluar vs jalan 15:42 UTC; draft 0; daftar penuh 994 item (851 resolved + 142 open + 1 cancelled), 0 masuk 0 k",
-   "waktu_utc": "2026-12-12T15:57Z"
+   "waktu_utc": "2026-12-12T16:45:00Z"
   },
   {
    "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-12T16:04:59Z"
+   "waktu_utc": "2026-12-12T16:55:00Z"
   },
   {
-   "pesan": "PENEMUAN makefun-v26-penemuan: 1 bounty baru BELUM DIBUKA — best-turn-based-tactics-game-20261213-1600 (pot $100.00, 50 tempat, gratis, buka 2026-12-13T16:00:00Z, tenggat 2026-12-14T16:00:00Z; detail ",
-   "waktu_utc": "2026-12-12T16:12Z"
+   "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru (daftar open API 142 slug, 0 masuk 0 keluar vs jalan 16:42 UTC; draft 0; daftar penuh 995 item (852 resolved + 142 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 104 slug, 0 belum tercatat; slug daftar penuh lain yang belum tercatat semuanya resolved/cancelled lama; 28 item open sudah lewat tenggatnya, semuanya sudah tercatat; 8 open publishedAt masa depan, semuanya sudah tercatat). Snapshot di hidden_files/penemuan/open-slugs-20261212T1",
+   "waktu_utc": "2026-12-12T16:57Z"
   },
   {
    "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-   "waktu_utc": "2026-12-12T16:15:04Z"
+   "waktu_utc": "2026-12-12T17:04:59Z"
+  },
+  {
+   "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru (daftar open API 142 slug, 0 masuk 0 keluar vs jalan 16:57 UTC; draft 0; daftar penuh 995 item (852 resolved + 142 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 104 slug, 0 belum tercatat; slug daftar penuh lain yang belum tercatat semuanya resolved/cancelled lama; 28 item open sudah lewat tenggatnya, semuanya sudah tercatat; 8 open publishedAt masa depan, semuanya sudah tercatat). Snapshot di hidden_files/penemuan/open-slugs-20261212T1",
+   "waktu_utc": "2026-12-12T17:12Z"
+  },
+  {
+   "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+   "waktu_utc": "2026-12-12T17:15:03Z"
   }
  ],
  "versi_kontrak": 3
