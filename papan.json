@@ -23,7 +23,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -26755,
+   "kelonggaran_menit": -26815,
    "kuota": {
     "hari_batas": 2,
     "hari_terpakai": null,
@@ -81,7 +81,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -26455,
+   "kelonggaran_menit": -26515,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -136,7 +136,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -26455,
+   "kelonggaran_menit": -26515,
    "kuota": {
     "hari_batas": null,
     "hari_terpakai": null,
@@ -192,7 +192,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -26395,
+   "kelonggaran_menit": -26455,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -247,7 +247,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -26215,
+   "kelonggaran_menit": -26275,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -302,7 +302,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -25855,
+   "kelonggaran_menit": -25915,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -357,7 +357,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -25675,
+   "kelonggaran_menit": -25735,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -412,7 +412,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -25435,
+   "kelonggaran_menit": -25495,
    "kuota": {
     "hari_batas": null,
     "hari_terpakai": null,
@@ -468,7 +468,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -25315,
+   "kelonggaran_menit": -25375,
    "kuota": {
     "hari_batas": 20,
     "hari_terpakai": null,
@@ -523,7 +523,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -24775,
+   "kelonggaran_menit": -24835,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -579,7 +579,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -24535,
+   "kelonggaran_menit": -24595,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -634,7 +634,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -23695,
+   "kelonggaran_menit": -23755,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -690,7 +690,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -22855,
+   "kelonggaran_menit": -22915,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -745,7 +745,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -22675,
+   "kelonggaran_menit": -22735,
    "kuota": {
     "hari_batas": 10,
     "hari_terpakai": null,
@@ -800,7 +800,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -16795,
+   "kelonggaran_menit": -16855,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -857,7 +857,7 @@
    "jalur": "normal",
    "jalur_cepat": false,
    "judul": null,
-   "kelonggaran_menit": -5695,
+   "kelonggaran_menit": -5755,
    "kuota": {
     "hari_batas": 5,
     "hari_terpakai": null,
@@ -1221,7 +1221,7 @@
    "vonis_crosscheck": null
   }
  ],
- "dibuat_pada_utc": "2026-12-18T02:25Z",
+ "dibuat_pada_utc": "2026-12-18T03:25Z",
  "kunci": {
   "langkah_terakhir": "LANGKAH TERAKHIR SELESAI: CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT (bundle --dry-run G17 jalan)",
   "sejak_utc": "2026-11-29T18:14:23Z",
