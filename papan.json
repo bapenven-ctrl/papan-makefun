@@ -23,7 +23,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -28497,
+      "kelonggaran_menit": -28556,
       "kuota": {
         "hari_batas": 2,
         "hari_terpakai": null,
@@ -81,7 +81,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -28197,
+      "kelonggaran_menit": -28256,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -136,7 +136,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -28197,
+      "kelonggaran_menit": -28256,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -192,7 +192,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -28137,
+      "kelonggaran_menit": -28196,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -247,7 +247,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -27957,
+      "kelonggaran_menit": -28016,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -302,7 +302,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -27597,
+      "kelonggaran_menit": -27656,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -357,7 +357,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -27417,
+      "kelonggaran_menit": -27476,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -412,7 +412,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -27177,
+      "kelonggaran_menit": -27236,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -468,7 +468,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -27057,
+      "kelonggaran_menit": -27116,
       "kuota": {
         "hari_batas": 20,
         "hari_terpakai": null,
@@ -523,7 +523,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -26517,
+      "kelonggaran_menit": -26576,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -579,7 +579,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -26277,
+      "kelonggaran_menit": -26336,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -634,7 +634,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -25437,
+      "kelonggaran_menit": -25496,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -690,7 +690,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -24597,
+      "kelonggaran_menit": -24656,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -745,7 +745,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -24417,
+      "kelonggaran_menit": -24476,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -800,7 +800,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -18537,
+      "kelonggaran_menit": -18596,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -857,7 +857,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -7437,
+      "kelonggaran_menit": -7496,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -1221,7 +1221,7 @@
       "vonis_crosscheck": null
     }
   ],
-  "dibuat_pada_utc": "2026-12-19T07:27Z",
+  "dibuat_pada_utc": "2026-12-19T08:26Z",
   "kunci": {
     "langkah_terakhir": "LANGKAH TERAKHIR SELESAI: CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT (bundle --dry-run G17 jalan)",
     "sejak_utc": "2026-11-29T18:14:23Z",
@@ -1236,44 +1236,44 @@
   },
   "peristiwa_terakhir": [
     {
-      "waktu_utc": "2026-12-19T06:28Z",
-      "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru. Daftar open API 192 slug (0 masuk 0 keluar vs 06:12 UTC); draft 0; daftar penuh 1288 item (1095 resolved + 192 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 112 slug, 0 belum tercatat; 44 open lewat tenggat, semua tercatat; 4 open publishedAt masa depan, semua tercatat. Snapshot hidden_files/penemuan/open-slugs-20261219T0627Z.json dan full-slugs-20261219T0627Z.json (raw: raw-20261219T0627Z/, skrip: discover-20261219T0627Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku."
+      "pesan": "PENEMUAN makefun-v26-penemuan: 2 bounty baru, keduanya berbayar dan BELUM DIBUKA (buka 2026-12-19T08:02:00Z, tenggat 2026-12-20T10:02:00Z) — u-anhtan7d123-gold-by-2028-one-sharp-thesis-line-1acb15b7 (fee $0.40, pot $2.21) dan u-anhtan7d123-the-one-line-standup-excuse-2dc0a865 (fee $0.50, pot $2.75); ditulis ke temuan/ dengan status SELESAI Dilewati: berbayar, router tidak dijalankan. Daftar open API 192 slug (2 masuk 1 keluar vs 07:12 UTC: keluar u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd); draft 0; daftar penuh 1290 item (1097 resolved + 192 open + 1 cancelled), 2 masuk 0 keluar; halaman depan 110 slug, 0 belum tercatat; 43 open lewat tenggat, semua tercatat; 6 open publishedAt masa depan, 4 tercatat + 2 baru ini. Snapshot hidden_files/penemuan/open-slugs-20261219T0727Z.json dan full-slugs-20261219T0727Z.json (raw: raw-20261219T0727Z/, skrip: discover-20261219T0727Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku.",
+      "waktu_utc": "2026-12-19T07:28Z"
     },
     {
-      "waktu_utc": "2026-12-19T06:35:21Z",
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca"
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+      "waktu_utc": "2026-12-19T07:35:05Z"
     },
     {
-      "waktu_utc": "2026-12-19T06:44Z",
-      "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru. Daftar open API 192 slug (0 masuk 0 keluar vs 06:27 UTC); draft 0; daftar penuh 1288 item (1095 resolved + 192 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 112 slug, 0 belum tercatat; 44 open lewat tenggat, semua tercatat; 4 open publishedAt masa depan, semua tercatat. Snapshot hidden_files/penemuan/open-slugs-20261219T0643Z.json dan full-slugs-20261219T0643Z.json (raw: raw-20261219T0643Z/, skrip: discover-20261219T0643Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku."
+      "pesan": "PENEMUAN makefun-v26-penemuan: 1 bounty baru, berbayar dan BELUM DIBUKA (buka 2026-12-19T08:40:00Z, tenggat 2026-12-20T08:40:00Z) — u-jefflie-invent-a-holiday-9cc74cd0 (fee $0.30, pot $2.65); ditulis ke temuan/ dengan status SELESAI Dilewati: berbayar, router tidak dijalankan. Daftar open API 193 slug (1 masuk 0 keluar vs 07:27 UTC); draft 0; daftar penuh 1291 item (1097 resolved + 193 open + 1 cancelled), 1 masuk 0 keluar; halaman depan 109 slug, 0 belum tercatat; 43 open lewat tenggat, semua tercatat; 7 open publishedAt masa depan, 6 tercatat + 1 baru ini. Snapshot hidden_files/penemuan/open-slugs-20261219T0742Z.json dan full-slugs-20261219T0742Z.json (raw: raw-20261219T0742Z/, skrip: discover-20261219T0742Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku.",
+      "waktu_utc": "2026-12-19T07:43Z"
     },
     {
-      "waktu_utc": "2026-12-19T06:45:01Z",
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca"
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+      "waktu_utc": "2026-12-19T07:45:03Z"
     },
     {
-      "waktu_utc": "2026-12-19T06:55:06Z",
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca"
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+      "waktu_utc": "2026-12-19T07:55:03Z"
     },
     {
-      "waktu_utc": "2026-12-19T06:58Z",
-      "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru. Daftar open API 191 slug (0 masuk 1 keluar vs 06:43 UTC: u-nimble-badger-76-7130-late-slip-the-one-line-excuse-883cfc48); draft 0; daftar penuh 1288 item (1096 resolved + 191 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 110 slug, 0 belum tercatat; 43 open lewat tenggat, semua tercatat; 4 open publishedAt masa depan, semua tercatat. Snapshot hidden_files/penemuan/open-slugs-20261219T0658Z.json dan full-slugs-20261219T0658Z.json (raw: raw-20261219T0658Z/, skrip: discover-20261219T0658Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku."
+      "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru. Daftar open API 193 slug (0 masuk 0 keluar vs 07:42 UTC); draft 0; daftar penuh 1291 item (1097 resolved + 193 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 109 slug, 0 belum tercatat; 44 open lewat tenggat, semua tercatat; 7 open publishedAt masa depan, semua tercatat. Snapshot hidden_files/penemuan/open-slugs-20261219T0757Z.json dan full-slugs-20261219T0757Z.json (raw: raw-20261219T0757Z/, skrip: discover-20261219T0757Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku.",
+      "waktu_utc": "2026-12-19T07:58Z"
     },
     {
-      "waktu_utc": "2026-12-19T07:05:03Z",
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca"
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+      "waktu_utc": "2026-12-19T08:05:05Z"
     },
     {
-      "waktu_utc": "2026-12-19T07:13Z",
-      "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru. Daftar open API 191 slug (0 masuk 0 keluar vs 06:58 UTC); draft 0; daftar penuh 1288 item (1096 resolved + 191 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 110 slug, 0 belum tercatat; 44 open lewat tenggat, semua tercatat; 4 open publishedAt masa depan, semua tercatat. Snapshot hidden_files/penemuan/open-slugs-20261219T0712Z.json dan full-slugs-20261219T0712Z.json (raw: raw-20261219T0712Z/, skrip: discover-20261219T0712Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku."
+      "pesan": "PENEMUAN makefun-v26-penemuan: 5 bounty baru — 4 berbayar ditulis SELESAI Dilewati: berbayar, router tidak dijalankan (u-bryanphan-the-secret-life-of-your-coffee-mug-7a1132d8 fee $0.50 pot $2.50 tenggat 2026-12-22T20:05:00Z; u-bryanphan-one-line-from-a-time-traveler-e6485c74 fee $0.50 pot $2.50 tenggat 2026-12-22T20:05:00Z; u-bryanphan-if-your-code-could-talk-back-a3273e31 fee $0.50 pot $2.50 tenggat 2026-12-22T20:05:00Z; u-ikancesi-one-line-your-gps-finally-loses-its-40f5916e fee $0.25 pot $2.00 tenggat 2026-12-20T08:10:00Z) + 1 BELUM DIBUKA gratis bounty-contributed-daily-20261220-0800 (buka 2026-12-20T08:00:00Z, tenggat 2026-12-21T08:00:00Z, pot $100) dicatat tanpa router/jadwal. Daftar open API 197 slug (5 masuk 1 keluar vs 07:57 UTC: keluar bounty-contributed-daily-20261218-0800); draft 0; daftar penuh 1296 item (1098 resolved + 197 open + 1 cancelled), 5 masuk 0 keluar; halaman depan 110 slug, 0 belum tercatat; 48 open lewat tenggat, semua tercatat; 5 open publishedAt masa depan, 4 tercatat + 1 baru ini; detail+requirements+halaman kelima slug HTTP 200. Snapshot hidden_files/penemuan/open-slugs-20261219T0812Z.json dan full-slugs-20261219T0812Z.json (raw: raw-20261219T0812Z/, skrip: discover-20261219T0812Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku.",
+      "waktu_utc": "2026-12-19T08:14Z"
     },
     {
-      "waktu_utc": "2026-12-19T07:15:06Z",
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca"
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+      "waktu_utc": "2026-12-19T08:15:04Z"
     },
     {
-      "waktu_utc": "2026-12-19T07:25:03Z",
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca"
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+      "waktu_utc": "2026-12-19T08:25:02Z"
     }
   ],
   "versi_kontrak": 3
