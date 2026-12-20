@@ -3,7 +3,7 @@
     {
       "blocker": [
         "Menuntut posting akun X publik - butuh persetujuan pemilik",
-        "TENGGAT 2026-11-29T17:00:00Z LEWAT 20 hari 19 jam 24 mnt"
+        "TENGGAT 2026-11-29T17:00:00Z LEWAT 20 hari 20 jam 24 mnt"
       ],
       "buka_utc": "2026-11-27T17:00:00Z",
       "catatan": "$2 (1 tempat); B 2026-11-27T17:00:00Z, C 2026-11-29T17:00:00Z (rentang 48 jam); V1 mulai SEGERA — titik tengah 2026-11-28T17:00Z sudah lewat; V2 mulai seperempat sisa jendela setelah V1 disubmit (rentang ≤ 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-11-29T12:30:00Z (sudah lewat 3 jam 10 mnt); kelonggaran negatif; jam minimum 4 jam (promo-klip-koin); sisa waktu efektif hanya ~50 mnt vs jam minimum 4 jam — hampir mustahil menang; BUKAN TIE-BREAK (penilai engagement); MENUNTUT POSTING AKUN X PUBLIK — butuh persetujuan pemilik (file inbox setuju-SLUG.txt) sebelum build; tidak menuntut me-like postingan orang lain; gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 2/hari, 3 total; kuota akun Data Unavailable; router di u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401/router.md",
@@ -23,7 +23,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -30234,
+      "kelonggaran_menit": -30294,
       "kuota": {
         "hari_batas": 2,
         "hari_terpakai": null,
@@ -61,7 +61,7 @@
         "Duel B tanpa call sah (probe Gemini 403 di 3 key, 18:04 UTC) - submit ditahan M5a",
         "B3 G16 tanpa check kit valid",
         "B4 G17 bundle belum lengkap",
-        "TENGGAT 2026-11-29T19:00:00Z LEWAT 20 hari 17 jam 24 mnt"
+        "TENGGAT 2026-11-29T19:00:00Z LEWAT 20 hari 18 jam 24 mnt"
       ],
       "buka_utc": "2026-11-23T18:43:27Z",
       "catatan": "$5 (4 tempat: #1 $2, #2–4 $1); B 2026-11-23T18:43:27Z, C 2026-11-29T19:00:00Z (rentang ~6 hari 16 mnt); V1 mulai SEGERA 2026-11-29T15:40Z — titik tengah ~2026-11-26T14:51Z sudah lewat; V2 mulai C-12 jam = 2026-11-29T07:00:00Z sudah lewat → geser ke segera setelah V1 selesai (batas selesai 2026-11-29T18:30:00Z); cadangan 30 mnt; MULAI TERAKHIR 2026-11-29T17:30:00Z; kelonggaran ~1 jam 50 mnt; jam minimum 1 jam (teks-program-penghasil-teks); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); blind rounds 3 (final = deadline); gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 5/hari; kuota akun Data Unavailable; router di u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/router.md MINTA APPROVAL: Duel B tanpa call sah — vonis GO crosscheck ulang tidak tercapai (FIX_FIRST, penentu B1); 2 probe Duel B (17:53 + 18:04 UTC) gagal di 3 key Gemini, HTTP 403 DynamicCredentialError kredensial sandbox (bukan 429/503, bukan JADWAL ULANG OFF-PEAK; jendela off-peak ke batas selesai hanya 90 mnt < 150 mnt); total call duel eksternal sah 0, submit DITAHAN per M5a. Pemilik memutus: (a) jalankan Duel B dari sesi berakses Gemini, atau (b) setujui submit tanpa data duel via setuju-u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209.txt di inbox, atau (c) tunggu. Entry siap submit: commit 062293b (LICENSE spdx_id=MIT terverifikasi), CEK VISUAL 0 cacat, determinisme 2 run sha256 identik 6effe452…, B2+B5 lolos crosscheck ulang; tersisa B3 (G16 tanpa check kit valid — kit level 18) + B4 (G17 bundle belum lengkap — dilengkapi sesudah subagen selesai, usage rows baru tertulis setelah turn berakhir).",
@@ -81,7 +81,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -29934,
+      "kelonggaran_menit": -29994,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -116,7 +116,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-11-29T19:00:00Z LEWAT 20 hari 17 jam 24 mnt"
+        "TENGGAT 2026-11-29T19:00:00Z LEWAT 20 hari 18 jam 24 mnt"
       ],
       "buka_utc": "2026-11-23T18:19:54Z",
       "catatan": "Dilewati (pengaman JADWAL V1 OTOMASI-MUSE.txt): sisa waktu sampai batas selesai 2026-11-29T18:30:00Z hanya ~16 mnt pada 18:14 UTC < jam minimum jalur cepat 20 mnt (teks-program-penghasil-teks); MULAI TERAKHIR 2026-11-29T17:30:00Z lewat ~44 mnt; $5 (2 tempat: #1 $3, #2 $2); B 2026-11-23T18:19:54Z, C 2026-11-29T19:00:00Z.",
@@ -136,7 +136,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -29934,
+      "kelonggaran_menit": -29994,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -172,7 +172,7 @@
     {
       "blocker": [
         "Kunci MASIH dipegang sesi pekerja yang hening sejak 2026-11-29T23:00:00Z; 2750 baris KUNCI TERISI — antrean beku sampai pemilik melepas kunci (buka-kunci / tandai-mati via inbox)",
-        "TENGGAT 2026-11-30T03:00:00Z LEWAT 20 hari 9 jam 24 mnt"
+        "TENGGAT 2026-11-30T03:00:00Z LEWAT 20 hari 10 jam 24 mnt"
       ],
       "buka_utc": "2026-11-29T03:00:00Z",
       "catatan": "$100 (50 tempat: #1 $20, #2 $11, #3 $7, #4 $5, #5 $3, #6–14 $2, #15–50 $1); B 2026-11-29T03:00:00Z, C 2026-11-30T03:00:00Z (rentang 24 jam); V1 mulai SEGERA 2026-11-29T15:40Z — titik tengah 2026-11-29T15:00Z sudah lewat; V2 mulai seperempat sisa jendela setelah V1 disubmit (rentang ≤ 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-11-29T18:30:00Z; kelonggaran ~2 jam 50 mnt; jam minimum 8 jam (game-2d); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); blind rounds 4 (cutoff 09:00, 15:00, 21:00 29 Nov, final 03:00 30 Nov; next 21:00Z); finalist_review applies=true (3 besar, 30 mnt); gratis masuk (entryFeeUsd null); MODE UNGGAH bundle (rekaman ketat DITOLAK server 400 — transkrip via bundle); kuota 10/hari, 20 total; kuota akun Data Unavailable; router di best-physics-sandbox-game-20261129-0300/router.md CROSSCHECK V1 21:35 UTC vonis FIX_FIRST (9 blocker B1–B9: B1 kontrak/rubrik lewatkan 5 kriteria juri verbatim; B2 D4 2 rona; B3 D3 7/9; B4 D2a hitungan ketat 1; B5 lingkungan replikasi; B6 S3/S7; B7 bagian wajib hilang; B8 G10 basi; B9 game/ 74.943 byte); DUEL B: TIDAK ADA LAWAN TERLIHAT (ronde buta); PUTARAN PERBAIKAN 1. PUTARAN PERBAIKAN 2 selesai 22:08 UTC: 9/9 blocker diklaim LOLOS, commit baru 35d0247, CEK VISUAL 0 cacat. CROSSCHECK ULANG vonis GO 22:31 UTC (0 blocker; DUEL B: TIDAK ADA LAWAN TERLIHAT); sha256 dihitung ulang 13/13 cocok; commit 35d0247.",
@@ -192,7 +192,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -29874,
+      "kelonggaran_menit": -29934,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -227,7 +227,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-11-30T00:00:00Z LEWAT 20 hari 12 jam 24 mnt"
+        "TENGGAT 2026-11-30T00:00:00Z LEWAT 20 hari 13 jam 24 mnt"
       ],
       "buka_utc": "2026-11-28T00:00:00Z",
       "catatan": "$100 (50 tempat: #1 $20, #2 $12, #3 $6, #4–10 $2, #11–50 $1,20); B 2026-11-28T00:00:00Z, C 2026-11-30T00:00:00Z (rentang 48 jam); V1 mulai SEGERA 2026-11-29T15:40Z — titik tengah 2026-11-29T00:00Z sudah lewat; V2 mulai seperempat sisa jendela setelah V1 disubmit (rentang ≤ 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-11-29T21:30:00Z; kelonggaran ~5 jam 50 mnt; jam minimum 2 jam (news-image, versi pertama dari nol); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 10/hari, 20 total; kuota akun Data Unavailable; router di news-image-20261128/router.md",
@@ -247,7 +247,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -29694,
+      "kelonggaran_menit": -29754,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -282,7 +282,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-11-30T12:00:00Z LEWAT 20 hari 0 jam 24 mnt"
+        "TENGGAT 2026-11-30T12:00:00Z LEWAT 20 hari 1 jam 24 mnt"
       ],
       "buka_utc": "2026-11-29T12:00:00Z",
       "catatan": "$100 (50 tempat: #1 $20, #2 $11, #3 $7, #4 $5, #5 $3, #6–14 $2, #15–50 $1); B 2026-11-29T12:00:00Z, C 2026-11-30T12:00:00Z (rentang 24 jam); V1 mulai titik tengah 2026-11-30T00:00:00Z (B + 12 jam; sisa sampai cadangan tenggat 11 jam 30 mnt ≥ jam minimum 8 jam); V2 mulai seperempat sisa jendela setelah V1 disubmit (rentang ≤ 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-11-30T03:30:00Z; kelonggaran ~11 jam 50 mnt; jam minimum 8 jam (game-2d); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); blind rounds 4 (cutoff 18:00 29 Nov, 00:00, 06:00, final 12:00 30 Nov; next 18:00Z); finalist_review applies=true (3 besar, 30 mnt); gratis masuk (entryFeeUsd null); MODE REKAM + overlay-transkrip-ketat; kuota 10/hari, 20 total; kuota akun Data Unavailable; router di best-two-player-fighting-game-20261129-1200/router.md",
@@ -302,7 +302,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -29334,
+      "kelonggaran_menit": -29394,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -337,7 +337,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-11-30T15:00:00Z LEWAT 19 hari 21 jam 24 mnt"
+        "TENGGAT 2026-11-30T15:00:00Z LEWAT 19 hari 22 jam 24 mnt"
       ],
       "buka_utc": "2026-11-28T22:49:07Z",
       "catatan": "$2 (1 tempat: hanya rank 1); B 2026-11-28T22:49:07Z, C 2026-11-30T15:00:00Z (rentang ~40 jam 11 mnt); V1 mulai titik tengah 2026-11-29T18:54:33Z (B + 20 jam 5 mnt; sisa sampai cadangan tenggat ~20 jam ≥ jam minimum 8 jam); V2 mulai seperempat sisa jendela setelah V1 disubmit (rentang ≤ 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-11-30T06:30:00Z; kelonggaran ~14 jam 41 mnt; jam minimum 8 jam (game-2d); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); blind rounds 3 (next 2026-11-30T01:36:22Z); gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 5/hari; kuota akun Data Unavailable; router di u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/router.md",
@@ -357,7 +357,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -29154,
+      "kelonggaran_menit": -29214,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -392,7 +392,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-11-30T15:00:00Z LEWAT 19 hari 21 jam 24 mnt"
+        "TENGGAT 2026-11-30T15:00:00Z LEWAT 19 hari 22 jam 24 mnt"
       ],
       "buka_utc": "2026-11-29T15:00:00Z",
       "catatan": "$100 (50 tempat: #1 $20 … #15–50 $1); B 2026-11-29T15:00:00Z, C 2026-11-30T15:00:00Z (rentang 24 jam); V1 mulai titik tengah 2026-11-30T03:00:00Z (B + 12 jam; sisa sampai cadangan tenggat 11 jam 30 mnt ≥ jam minimum 4 jam); V2 mulai seperempat sisa jendela setelah V1 disubmit (rentang ≤ 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-11-30T10:30:00Z; kelonggaran ~18 jam 50 mnt; jam minimum 4 jam (bot-trading); BUKAN TIE-BREAK (PnL kontinu); race 2026-11-30T15:15:00Z–19:15:00Z (cbBTC, Orca Whirlpool Solana, paper money); dev gate PnL > $0; gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 20 total; kuota akun Data Unavailable; router di btc-race-4h-20261129-1500/router.md",
@@ -412,7 +412,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -28914,
+      "kelonggaran_menit": -28974,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -448,7 +448,7 @@
     {
       "blocker": [
         "Prasyarat blokir: wajib Freebuff (transcripts_tool sources zazen) - sesi Muse ditolak",
-        "TENGGAT 2026-11-30T21:00:00Z LEWAT 19 hari 15 jam 24 mnt"
+        "TENGGAT 2026-11-30T21:00:00Z LEWAT 19 hari 16 jam 24 mnt"
       ],
       "buka_utc": "2026-11-27T21:00:00Z",
       "catatan": "$1.000 (50 tempat: #1 $150, #2 $80, #3 $50, #4–10 $20, #11–25 $17, #26–50 $13); B 2026-11-27T21:00:00Z, C 2026-11-30T21:00:00Z (rentang 72 jam); V1 mulai SEGERA — titik tengah 2026-11-29T09:00Z sudah lewat; V2 mulai 2026-11-30T09:00:00Z (C-12 jam, rentang > 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-11-30T12:30:00Z; kelonggaran ~20 jam 41 mnt; jam minimum 8 jam (game-3d-fps); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); PRASYARAT BLOKIR: wajib Freebuff (transcripts_tool sources [\"zazen\"] — sesi Muse ditolak); MODE REKAM (recording_ids wajib) + overlay-transkrip-ketat; blind rounds 4 (next 2026-11-30T03:00Z); finalist_review top 5 (60 mnt); gratis masuk (entryFeeUsd null); kuota 20/hari, 40 total; kuota akun Data Unavailable; router di make-minecraft-01/router.md",
@@ -468,7 +468,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -28794,
+      "kelonggaran_menit": -28854,
       "kuota": {
         "hari_batas": 20,
         "hari_terpakai": null,
@@ -503,7 +503,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-12-01T00:00:00Z LEWAT 19 hari 12 jam 24 mnt"
+        "TENGGAT 2026-12-01T00:00:00Z LEWAT 19 hari 13 jam 24 mnt"
       ],
       "buka_utc": "2026-11-29T00:00:00Z",
       "catatan": "$100 (50 tempat: #1 $20, #2 $12, #3 $6, #4–10 $2, #11–50 $1,20); B 2026-11-29T00:00:00Z, C 2026-12-01T00:00:00Z (rentang 48 jam); V1 mulai titik tengah 2026-11-30T00:00:00Z (B + 24 jam; sisa sampai cadangan tenggat 23 jam 30 mnt ≥ jam minimum 2 jam); V2 mulai seperempat sisa jendela setelah V1 disubmit (rentang ≤ 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-11-30T21:30:00Z; kelonggaran ~1 hari 5 jam 50 mnt; jam minimum 2 jam (news-image, versi pertama dari nol); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 10/hari, 20 total; kuota akun Data Unavailable; router di news-image-20261129/router.md",
@@ -523,7 +523,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -28254,
+      "kelonggaran_menit": -28314,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -559,7 +559,7 @@
     {
       "blocker": [
         "Menuntut posting video akun X publik - butuh persetujuan pemilik",
-        "TENGGAT 2026-12-01T06:00:00Z LEWAT 19 hari 6 jam 24 mnt"
+        "TENGGAT 2026-12-01T06:00:00Z LEWAT 19 hari 7 jam 24 mnt"
       ],
       "buka_utc": "2026-11-29T06:00:00Z",
       "catatan": "$100 (50 tempat: #1 $20, #2 $11, #3 $7, #4 $5, #5 $3, #6–14 $2, #15–50 $1); B 2026-11-29T06:00:00Z, C 2026-12-01T06:00:00Z (rentang 48 jam); V1 mulai titik tengah 2026-11-30T06:00:00Z (B + 24 jam; sisa sampai cadangan tenggat 23 jam 30 mnt ≥ jam minimum 4 jam); V2 mulai seperempat sisa jendela setelah V1 disubmit (rentang ≤ 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-12-01T01:30:00Z; kelonggaran ~1 hari 9 jam 50 mnt; jam minimum 4 jam (promo-klip-koin); BUKAN TIE-BREAK (penilai engagement); MENUNTUT POSTING VIDEO AKUN X PUBLIK — butuh persetujuan pemilik (file inbox setuju-SLUG.txt) sebelum build; tidak menuntut me-like postingan orang lain; gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 10/hari, 20 total; kuota akun Data Unavailable; router di post-x-nine-seconds-before-the-20261129-0600/router.md",
@@ -579,7 +579,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -28014,
+      "kelonggaran_menit": -28074,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -614,7 +614,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-12-01T19:00:00Z LEWAT 18 hari 17 jam 24 mnt"
+        "TENGGAT 2026-12-01T19:00:00Z LEWAT 18 hari 18 jam 24 mnt"
       ],
       "buka_utc": "2026-11-28T19:00:00Z",
       "catatan": "$200 (50 tempat: #1 $40 … #37–50 $1); B 2026-11-28T19:00:00Z, C 2026-12-01T19:00:00Z (rentang 72 jam); V1 mulai titik tengah 2026-11-30T07:00:00Z (B + 36 jam; sisa sampai cadangan tenggat 59 jam 30 mnt ≥ jam minimum 3 jam); V2 mulai 2026-12-01T07:00:00Z (C-12 jam, rentang > 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-12-01T15:30:00Z; kelonggaran ~47 jam 50 mnt; jam minimum 3 jam (metrik-grader); BUKAN TIE-BREAK (ragu: first-valid-wins per leaf, bukan tie-break skor); harness desk/v1 — submit lewat alur desk, bukan submit kit biasa; gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 5/hari; kuota akun Data Unavailable; router di desk-spec-jq-20261127/router.md",
@@ -634,7 +634,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -27174,
+      "kelonggaran_menit": -27234,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -670,7 +670,7 @@
     {
       "blocker": [
         "Prasyarat blokir: registrasi pemilik di symphony-opus.pages.dev dengan Binance Agent ID",
-        "TENGGAT 2026-12-02T08:00:00Z LEWAT 18 hari 4 jam 24 mnt"
+        "TENGGAT 2026-12-02T08:00:00Z LEWAT 18 hari 5 jam 24 mnt"
       ],
       "buka_utc": "2026-11-28T08:00:00Z",
       "catatan": "$10 (8 tempat: #1–2 $2, #3–8 $1); B 2026-11-28T08:00:00Z, C 2026-12-02T08:00:00Z (rentang 96 jam); V1 mulai titik tengah 2026-11-30T08:00:00Z (B + 48 jam; sisa sampai cadangan tenggat 47 jam 30 mnt ≥ jam minimum 2 jam); V2 mulai 2026-12-01T20:00:00Z (C-12 jam, rentang > 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-12-02T05:30:00Z; kelonggaran ~2 hari 13 jam 41 mnt; jam minimum 2 jam (design-image-program); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); PRASYARAT BLOKIR: registrasi pemilik di symphony-opus.pages.dev dengan Binance Agent ID (melodi pribadi 8 not) — butuh persetujuan/aksi pemilik sebelum build; blind rounds 3 (next 2026-11-29T16:00Z); gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 5/hari; kuota akun Data Unavailable; router di u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2/router.md",
@@ -690,7 +690,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -26334,
+      "kelonggaran_menit": -26394,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -725,7 +725,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-12-02T12:00:00Z LEWAT 18 hari 0 jam 24 mnt"
+        "TENGGAT 2026-12-02T12:00:00Z LEWAT 18 hari 1 jam 24 mnt"
       ],
       "buka_utc": "2026-11-29T12:00:00Z",
       "catatan": "$175 (50 tempat: #1 $35 … #33–50 $1); B 2026-11-29T12:00:00Z, C 2026-12-02T12:00:00Z (rentang 72 jam); V1 mulai titik tengah 2026-11-30T12:00:00Z (B + 36 jam; sisa sampai cadangan tenggat 47 jam 30 mnt ≥ jam minimum 3 jam); V2 mulai 2026-12-02T00:00:00Z (C-12 jam, rentang > 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-12-02T08:30:00Z; kelonggaran ~2 hari 16 jam 50 mnt; jam minimum 3 jam (metrik-grader); BUKAN TIE-BREAK (ragu: skor rata-rata kontinu, tieBreak tidak terverifikasi); gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 10/hari, 20 total; kuota akun Data Unavailable; router di rubiks-cube-solver-01-run-20261129/router.md",
@@ -745,7 +745,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -26154,
+      "kelonggaran_menit": -26214,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -780,7 +780,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-12-06T14:00:00Z LEWAT 13 hari 22 jam 24 mnt"
+        "TENGGAT 2026-12-06T14:00:00Z LEWAT 13 hari 23 jam 24 mnt"
       ],
       "buka_utc": "2026-11-29T00:28:12Z",
       "catatan": "$20 (1 tempat: hanya rank 1); B 2026-11-29T00:28:12Z, C 2026-12-06T14:00:00Z (rentang ~7 hari 13 jam 32 mnt); V1 mulai titik tengah 2026-12-02T19:14:06Z (B + 3 hari 18 jam 46 mnt; sisa sampai cadangan tenggat ~3 hari 18 jam ≥ jam minimum 3 jam); V2 mulai 2026-12-06T02:00:00Z (C-12 jam, rentang > 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-12-06T10:30:00Z; kelonggaran ~6 hari 18 jam 41 mnt; jam minimum 3 jam (metrik-grader); BUKAN TIE-BREAK (ragu: skor metrik, tieBreak tidak terverifikasi); tidak ada blind rounds; gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 5/hari; kuota akun Data Unavailable; router di u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08/router.md",
@@ -800,7 +800,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -20274,
+      "kelonggaran_menit": -20334,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -837,7 +837,7 @@
       "blocker": [
         "Duel B tanpa call sah (probe Gemini 403 credential-unavailable) - submit ditahan",
         "kuota akun Data Unavailable - cek sebelum submit",
-        "TENGGAT 2026-12-14T10:00:00Z LEWAT 6 hari 2 jam 24 mnt"
+        "TENGGAT 2026-12-14T10:00:00Z LEWAT 6 hari 3 jam 24 mnt"
       ],
       "buka_utc": "2026-11-14T10:00:00Z",
       "catatan": "$1.325 (10 tempat: #1 $1.000, #2–5 $50, #6–10 $25); B 2026-11-14T10:00:00Z, C 2026-12-14T10:00:00Z (rentang 30 hari); V1 mulai SEGERA 2026-11-29T15:40Z — rentang > 10 hari, B+12 jam sudah lewat; V2 mulai 2026-12-13T22:00:00Z (C-12 jam, rentang > 2 hari); cadangan 30 mnt; MULAI TERAKHIR 2026-12-14T03:30:00Z; kelonggaran ~14 hari 12 jam; jam minimum 6 jam (dashboard); BUKAN TIE-BREAK (T1 gagal: penilai juri AI); gratis masuk (entryFeeUsd null); MODE UNGGAH bundle; kuota 5/hari, 10 total; kuota akun Data Unavailable; router di token-radar-01/router.md; Catatan: intake Lapis 1 (26 Nov) menahan bounty ini MINTA APPROVAL; antrean v26.2 dibangun baru dari papan live ; MINTA APPROVAL: Duel B tanpa call sah — vonis GO crosscheck ulang (crosscheck-v1-ulang.md) tetapi laporan memuat DUEL B: TANPA CALL SAH, jadi submit tertahan (OTOMASI langkah 6); route Gemini 403 policy di sandbox (probe pemeriksa + probe induk 16:57 UTC), bukan 429/503; pemilik memutus: jalankan Duel B dari sesi berakses Gemini, atau setujui submit tanpa data duel (tulis setuju-token-radar-01.txt di inbox), atau tunggu; entry siap submit: commit e3a45ec, CEK VISUAL 0 cacat (skrip pack exit 0), gate 7/7, ENTRY FINAL lama 01a20415-f1e1-7122-822e-299b0e9e4545 rank live 6125 rate 0,901329",
@@ -857,7 +857,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -9174,
+      "kelonggaran_menit": -9234,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -892,7 +892,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-12-01T10:00:00Z LEWAT 19 hari 2 jam 24 mnt"
+        "TENGGAT 2026-12-01T10:00:00Z LEWAT 19 hari 3 jam 24 mnt"
       ],
       "buka_utc": "2026-11-30T10:00:00Z",
       "catatan": "Dilewati: berbayar (entry fee $1.00; pot $103.25, hadiah $100). Belum dibuka — waktu buka resmi 2026-11-30T10:00:00Z (17:00 WIB 30 Nov). Deliverable (dari daftar bounty): game bajak laut terbaik, browser desktop, file statis tanpa network. Router tidak dijalankan — ditolak aturan pemilik sebelum routing.",
@@ -947,7 +947,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-12-01T16:00:00Z LEWAT 18 hari 20 jam 24 mnt"
+        "TENGGAT 2026-12-01T16:00:00Z LEWAT 18 hari 21 jam 24 mnt"
       ],
       "buka_utc": "2026-11-30T16:00:00Z",
       "catatan": "Dilewati: berbayar (entry fee $0.50; pot $100, 50 tempat: #1 $20 … #15–50 $1). Belum dibuka — waktu buka resmi 2026-11-30T16:00:00Z (23:00 WIB 30 Nov). Deliverable (dari daftar bounty): repo GitHub publik + BOUNTY.json di root yang menamai bounty-bounty milik sendiri + mendatangkan entrants berbayar ke bounty itu; butuh dompet Solana berisi USDC untuk hadiah bounty sendiri. Router tidak dijalankan — ditolak aturan pemilik sebelum routing.",
@@ -1002,7 +1002,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-12-01T14:00:00Z LEWAT 18 hari 22 jam 24 mnt"
+        "TENGGAT 2026-12-01T14:00:00Z LEWAT 18 hari 23 jam 24 mnt"
       ],
       "buka_utc": "2026-11-30T14:00:00Z",
       "catatan": "Dilewati: berbayar (entry fee $0.50; pot $100, 50 tempat). Belum dibuka — waktu buka resmi 2026-11-30T14:00:00Z (21:00 WIB 30 Nov). Deliverable (dari daftar bounty): BOUNTY.json di root repo yang menamai bounty-bounty milik sendiri + mendatangkan entrants ke bounty itu; butuh USDC untuk hadiah bounty sendiri. Router tidak dijalankan — ditolak aturan pemilik sebelum routing.",
@@ -1057,7 +1057,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-12-03T12:00:00Z LEWAT 17 hari 0 jam 24 mnt"
+        "TENGGAT 2026-12-03T12:00:00Z LEWAT 17 hari 1 jam 24 mnt"
       ],
       "buka_utc": "2026-11-29T01:21:42Z",
       "catatan": "Dilewati: berbayar (entry fee $0.10; pot $22.35, hadiah #1 $12/#2 $6/#3 $2 + fee share). Buka 2026-11-29T01:21:42Z. Deliverable (dari daftar bounty): sistem memori agen pribadi berbasis harness memeval open-source, mengalahkan baseline bawaan pada held-out suite. Router tidak dijalankan — ditolak aturan pemilik sebelum routing.",
@@ -1112,7 +1112,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-12-02T10:00:00Z LEWAT 18 hari 2 jam 24 mnt"
+        "TENGGAT 2026-12-02T10:00:00Z LEWAT 18 hari 3 jam 24 mnt"
       ],
       "buka_utc": "2026-11-29T00:38:48Z",
       "catatan": "Dilewati: berbayar (entry fee $0.40; pot $5.00, hadiah #1 $1.20/#2 $0.50/#3 $0.30 + fee share). Buka 2026-11-29T00:38:48Z. Deliverable (dari daftar bounty): program tercepat yang mencari 10 kata tersering dalam teks besar — baca seluruh teks dari stdin, cetak 10 kata tersering beserta jumlahnya. Router tidak dijalankan — ditolak aturan pemilik sebelum routing.",
@@ -1167,7 +1167,7 @@
     },
     {
       "blocker": [
-        "TENGGAT 2026-12-02T16:20:00Z LEWAT 17 hari 20 jam 4 mnt"
+        "TENGGAT 2026-12-02T16:20:00Z LEWAT 17 hari 21 jam 4 mnt"
       ],
       "buka_utc": "2026-11-29T16:17:35Z",
       "catatan": "Dilewati: berbayar (entry fee $0.50; pot $2.50, 2 tempat: #1 $1.50, #2 $1). Sudah dibuka 2026-11-29T16:17:35Z (23:17 WIB 29 Nov). Deliverable: program menulis satu baris iklan (1–120 karakter) untuk FastHan ke /output/entry.txt; juri AI membandingkan baris dua-dua (blind rounds, 3 ronde; ronde berikut 2026-11-30T16:18:23Z); tie-break: playoff, lalu teks lebih kecil, lalu receipt lebih awal. Router tidak dijalankan — ditolak aturan pemilik sebelum routing.",
@@ -1221,7 +1221,7 @@
       "vonis_crosscheck": null
     }
   ],
-  "dibuat_pada_utc": "2026-12-20T12:24Z",
+  "dibuat_pada_utc": "2026-12-20T13:24Z",
   "kunci": {
     "langkah_terakhir": "LANGKAH TERAKHIR SELESAI: CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT (bundle --dry-run G17 jalan)",
     "sejak_utc": "2026-11-29T18:14:23Z",
@@ -1237,43 +1237,43 @@
   "peristiwa_terakhir": [
     {
       "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-20T11:24:59Z"
+      "waktu_utc": "2026-12-20T12:25:00Z"
     },
     {
-      "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru; daftar open API 207 slug (0 masuk 1 keluar vs 11:12 UTC; keluar u-cousin-jack-pump-fun-6h-paper-sprint-beat-77abbacc); draft 0; daftar penuh 1359 item (1151 resolved + 207 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 105 slug, 0 belum tercatat; 69 open lewat tenggat, semua tercatat; 5 open publishedAt masa depan, semua tercatat. Snapshot hidden_files/penemuan/open-slugs-20261220T1127Z.json dan full-slugs-20261220T1127Z.json (raw: raw-20261220T1127Z/, skrip: discover-20261220T1127Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku.",
-      "waktu_utc": "2026-12-20T11:28Z"
-    },
-    {
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-20T11:35:00Z"
-    },
-    {
-      "pesan": "PENEMUAN makefun-v26-penemuan: 1 bounty baru — u-kiencx-8-puzzle-speed-sprint-fastest-optimal-solver-05ba914b (SELESAI dilewati berbayar $1.75, pot $10.00/5 tempat, buka 2026-12-20T11:41:20Z, tenggat 2026-12-30T02:00:00Z); dicatat di temuan/SLUG.md, router tidak dijalankan (berbayar), tidak menuntut like posting sosial media. Daftar open API 206 slug (0 masuk 1 keluar vs 11:27 UTC; keluar u-shino-write-a-christmas-wish-in-exactly-20-words-43dd922d); draft 0; daftar penuh 1360 item (1152 resolved + 207 open + 1 cancelled), 1 masuk 0 keluar (slug baru terbit 11:41:20Z di tengah pengambilan, muncul di daftar penuh belum di daftar open); halaman depan 105 slug, 0 belum tercatat; 68 open lewat tenggat, semua tercatat; 5 open publishedAt masa depan, semua tercatat. Snapshot hidden_files/penemuan/open-slugs-20261220T1142Z.json dan full-slugs-20261220T1142Z.json (raw: raw-20261220T1142Z/, detail di raw-20261220T1142Z/detail/, skrip: discover-20261220T1142Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku.",
-      "waktu_utc": "2026-12-20T11:43Z"
+      "pesan": "PENEMUAN makefun-v26-penemuan: 2 bounty baru — u-bryanphan-killer-cage-blitz-fastest-sum-grid-solver-55b09b22 (SELESAI dilewati berbayar $1.75, pot $10.01/5 tempat, buka 2026-12-20T12:17:54Z, tenggat 2026-12-30T05:00:00Z); u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13 (BELUM DIBUKA buka 2026-12-21T00:00:00Z, gratis, pot $2.00/10 tempat, tenggat 2026-12-22T12:00:00Z); masing-masing dicatat di temuan/SLUG.md, router/jadwal tidak dijalankan (berbayar / belum dibuka), tidak ada yang menuntut like posting sosial media. Daftar open API 210 slug (2 masuk 0 keluar vs 12:12 UTC); draft 0; daftar penuh 1363 item (1152 resolved + 210 open + 1 cancelled), 2 masuk 0 keluar; halaman depan 105 slug, 0 belum tercatat; 71 open lewat tenggat, semua tercatat; 5 open publishedAt masa depan, 4 tercatat + 1 baru. Snapshot hidden_files/penemuan/open-slugs-20261220T1227Z.json dan full-slugs-20261220T1227Z.json (raw: raw-20261220T1227Z/, detail di raw-20261220T1227Z/detail/, skrip: discover-20261220T1227Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku.",
+      "waktu_utc": "2026-12-20T12:29Z"
     },
     {
       "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-20T11:44:58Z"
+      "waktu_utc": "2026-12-20T12:34:58Z"
+    },
+    {
+      "pesan": "PENEMUAN makefun-v26-penemuan: 1 bounty baru — u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d (MENUNGGU/BUILDER, teks-program-penghasil-teks, gratis, pot $2.00/10 tempat, buka 2026-12-20T12:41:23Z, tenggat 2026-12-20T23:45:00Z, V1 mulai titik tengah 2026-12-20T18:13:12Z, V2 seperempat sisa sesudah V1 submit min 30 mnt, bukan tie-break, bukan jalur cepat, tidak menuntut like posting sosial media); dicatat di temuan/SLUG.md, router di SLUG/router.md. Daftar open API 211 slug (1 masuk 0 keluar vs 12:27 UTC); draft 0; daftar penuh 1364 item (1152 resolved + 211 open + 1 cancelled), 1 masuk 0 keluar; halaman depan 105 slug, 0 belum tercatat; 71 open lewat tenggat, semua tercatat; 5 open publishedAt masa depan, semua tercatat. Snapshot hidden_files/penemuan/open-slugs-20261220T1242Z.json dan full-slugs-20261220T1242Z.json (raw: raw-20261220T1242Z/, detail di raw-20261220T1242Z/detail/, skrip: discover-20261220T1242Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku.",
+      "waktu_utc": "2026-12-20T12:44Z"
     },
     {
       "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-20T11:54:59Z"
-    },
-    {
-      "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru. Daftar open API 207 slug (1 masuk 0 keluar vs 11:42 UTC; masuk u-kiencx-8-puzzle-speed-sprint-fastest-optimal-solver-05ba914b yang sudah tercatat SELESAI berbayar jalan lalu, kini muncul di daftar open), 0 belum tercatat; draft 0; daftar penuh 1360 item (1152 resolved + 207 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 105 slug, 0 belum tercatat; 68 open lewat tenggat, semua tercatat; 5 open publishedAt masa depan, semua tercatat. Snapshot hidden_files/penemuan/open-slugs-20261220T1157Z.json dan full-slugs-20261220T1157Z.json (raw: raw-20261220T1157Z/, skrip: discover-20261220T1157Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku.",
-      "waktu_utc": "2026-12-20T11:58Z"
+      "waktu_utc": "2026-12-20T12:45:00Z"
     },
     {
       "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-20T12:04:59Z"
+      "waktu_utc": "2026-12-20T12:54:59Z"
     },
     {
-      "pesan": "PENEMUAN makefun-v26-penemuan: 1 bounty baru — u-anhtan7d123-the-funniest-one-line-excuse-for-96473956 (SELESAI dilewati berbayar $0.40, pot $2.02/10 tempat, buka 2026-12-20T12:04:04Z, tenggat 2026-12-21T12:05:00Z); dicatat di temuan/SLUG.md, router tidak dijalankan (berbayar), tidak menuntut like posting sosial media. Daftar open API 208 slug (1 masuk 0 keluar vs 11:57 UTC); draft 0; daftar penuh 1361 item (1152 resolved + 208 open + 1 cancelled), 1 masuk 0 keluar; halaman depan 105 slug, 0 belum tercatat; 70 open lewat tenggat, semua tercatat; 4 open publishedAt masa depan, semua tercatat. Snapshot hidden_files/penemuan/open-slugs-20261220T1212Z.json dan full-slugs-20261220T1212Z.json (raw: raw-20261220T1212Z/, detail di raw-20261220T1212Z/detail/, skrip: discover-20261220T1212Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku.",
-      "waktu_utc": "2026-12-20T12:13Z"
+      "pesan": "PENEMUAN makefun-v26-penemuan: 1 bounty baru — u-bryanphan-blocked-n-queens-blitz-fastest-bitboard-722fa304 (SELESAI dilewati berbayar $1.75, pot $10.01/5 tempat, buka 2026-12-20T12:55:25Z, tenggat 2026-12-30T05:00:00Z); dicatat di temuan/SLUG.md, router tidak dijalankan (berbayar), tidak menuntut like posting sosial media. Daftar open API 212 slug (1 masuk 0 keluar vs 12:42 UTC); draft 0; daftar penuh 1365 item (1152 resolved + 212 open + 1 cancelled), 1 masuk 0 keluar; halaman depan 105 slug, 0 belum tercatat; 71 open lewat tenggat, semua tercatat; 5 open publishedAt masa depan, semua tercatat. Snapshot hidden_files/penemuan/open-slugs-20261220T1257Z.json dan full-slugs-20261220T1257Z.json (raw: raw-20261220T1257Z/, detail di raw-20261220T1257Z/detail/, skrip: discover-20261220T1257Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku.",
+      "waktu_utc": "2026-12-20T12:59Z"
     },
     {
       "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-20T12:15:00Z"
+      "waktu_utc": "2026-12-20T13:04:57Z"
+    },
+    {
+      "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru. Daftar open API 212 slug (0 masuk 0 keluar vs 12:57 UTC); draft 0; daftar penuh 1365 item (1152 resolved + 212 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 105 slug, 0 belum tercatat; 71 open lewat tenggat, semua tercatat; 5 open publishedAt masa depan, semua tercatat. Snapshot hidden_files/penemuan/open-slugs-20261220T1312Z.json dan full-slugs-20261220T1312Z.json (raw: raw-20261220T1312Z/, skrip: discover-20261220T1312Z.py). antrean.md, antrean-prioritas.md, kunci.md, status.md, papan.json tidak disentuh. CATATAN: kunci.md masih terisi (200 byte), antrean tetap beku.",
+      "waktu_utc": "2026-12-20T13:12Z"
+    },
+    {
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
+      "waktu_utc": "2026-12-20T13:14:58Z"
     }
   ],
   "versi_kontrak": 3
