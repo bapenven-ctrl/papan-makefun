@@ -23,7 +23,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -45475,
+      "kelonggaran_menit": -45534,
       "kuota": {
         "hari_batas": 2,
         "hari_terpakai": null,
@@ -81,7 +81,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -45175,
+      "kelonggaran_menit": -45234,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -136,7 +136,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -45175,
+      "kelonggaran_menit": -45234,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -192,7 +192,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -45115,
+      "kelonggaran_menit": -45174,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -247,7 +247,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -44935,
+      "kelonggaran_menit": -44994,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -302,7 +302,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -44575,
+      "kelonggaran_menit": -44634,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -357,7 +357,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -44395,
+      "kelonggaran_menit": -44454,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -412,7 +412,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -44155,
+      "kelonggaran_menit": -44214,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -468,7 +468,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -44035,
+      "kelonggaran_menit": -44094,
       "kuota": {
         "hari_batas": 20,
         "hari_terpakai": null,
@@ -523,7 +523,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -43495,
+      "kelonggaran_menit": -43554,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -579,7 +579,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -43255,
+      "kelonggaran_menit": -43314,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -634,7 +634,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -42415,
+      "kelonggaran_menit": -42474,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -690,7 +690,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -41575,
+      "kelonggaran_menit": -41634,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -745,7 +745,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -41395,
+      "kelonggaran_menit": -41454,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": null,
@@ -800,7 +800,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -35515,
+      "kelonggaran_menit": -35574,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -857,7 +857,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -24415,
+      "kelonggaran_menit": -24474,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": null,
@@ -1221,7 +1221,7 @@
       "vonis_crosscheck": null
     }
   ],
-  "dibuat_pada_utc": "2026-12-31T02:25:00Z",
+  "dibuat_pada_utc": "2026-12-31T03:24:00Z",
   "kunci": {
     "langkah_terakhir": "LANGKAH TERAKHIR SELESAI: CROSSCHECK ULANG vonis GO 22:31 UTC; sha256 13/13 cocok; SUBMIT (bundle --dry-run G17 jalan)",
     "sejak_utc": "2026-11-29T18:14:23Z",
@@ -1236,44 +1236,44 @@
   },
   "peristiwa_terakhir": [
     {
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-31T00:55:03Z"
+      "waktu_utc": "2026-12-31T02:25:01Z",
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca"
     },
     {
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-31T01:05:06Z"
+      "waktu_utc": "2026-12-31T02:28Z",
+      "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru (open 120 slug, 0 masuk 1 keluar vs 02:12 UTC — keluar/resolved: u-anhtan7d123-blocked-15-puzzle-fastest-exact-solver-c5ad9b68; draft 0; daftar penuh 1720 item (1599 resolved + 120 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 105 slug, 0 belum tercatat; 29 open lewat tenggat, semua tercatat; 2 open publishedAt masa depan tercatat: desk-sharpe-climb-20261231 buka 2026-12-31T12:00Z, boost-x-daily-20261231-2000 buka 2026-12-31T20:00Z). Sn"
     },
     {
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-31T01:15:05Z"
+      "waktu_utc": "2026-12-31T02:35:06Z",
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca"
     },
     {
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-31T01:25:09Z"
+      "waktu_utc": "2026-12-31T02:43Z",
+      "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru (open 120 slug, 0 masuk 0 keluar vs 02:27 UTC; draft 0; daftar penuh 1720 item (1599 resolved + 120 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 104 slug, 0 belum tercatat; 29 open lewat tenggat, semua tercatat; 2 open publishedAt masa depan tercatat: desk-sharpe-climb-20261231 buka 2026-12-31T12:00Z, boost-x-daily-20261231-2000 buka 2026-12-31T20:00Z). Snapshot hidden_files/penemuan/open-slugs-20261231T0242Z.json dan full-slugs-202612"
     },
     {
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-31T01:35:03Z"
+      "waktu_utc": "2026-12-31T02:45:05Z",
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca"
     },
     {
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-31T01:45:05Z"
+      "waktu_utc": "2026-12-31T02:55:04Z",
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca"
     },
     {
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-31T01:55:03Z"
+      "waktu_utc": "2026-12-31T02:58Z",
+      "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru (open 120 slug, 0 masuk 0 keluar vs 02:42 UTC; draft 0; daftar penuh 1720 item (1599 resolved + 120 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 103 slug, 0 belum tercatat; 29 open lewat tenggat, semua tercatat; 2 open publishedAt masa depan tercatat: desk-sharpe-climb-20261231 buka 2026-12-31T12:00Z, boost-x-daily-20261231-2000 buka 2026-12-31T20:00Z). Snapshot hidden_files/penemuan/open-slugs-20261231T0257Z.json dan full-slugs-202612"
     },
     {
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-31T02:05:03Z"
+      "waktu_utc": "2026-12-31T03:05:04Z",
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca"
     },
     {
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-31T02:15:04Z"
+      "waktu_utc": "2026-12-31T03:13Z",
+      "pesan": "PENEMUAN makefun-v26-penemuan: tidak ada bounty baru (open 118 slug, 0 masuk 2 keluar vs 02:57 UTC — keluar: u-anhtan7d123-15-puzzle-blitz-fastest-exact-solver-9f4c85a7, u-kiencx-8-puzzle-speed-sprint-fastest-optimal-solver-05ba914b; draft 0; daftar penuh 1720 item (1601 resolved + 118 open + 1 cancelled), 0 masuk 0 keluar; halaman depan 103 slug, 0 belum tercatat; 27 open lewat tenggat, semua tercatat; 2 open publishedAt masa depan tercatat: desk-sharpe-climb-20261231 buka 2026-12-31T12:00Z, bo"
     },
     {
-      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca",
-      "waktu_utc": "2026-12-31T02:25:01Z"
+      "waktu_utc": "2026-12-31T03:15:03Z",
+      "pesan": "PEKERJA makefun-v26-pekerja: KUNCI TERISI — berhenti di rem, pack tidak dibaca"
     }
   ],
   "versi_kontrak": 3
